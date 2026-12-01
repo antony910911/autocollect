@@ -55,6 +55,8 @@ lessons/<課程名>/
 | 同上（`c0*.md`） | 硝化槽＋植體槽與延伸應用（5 章） | 硝化槽＋植體槽：耦合設計與延伸應用 |
 | `lessons/ai-basics/` | AI 是什麼：定義、類型、限制（7 章） | AI 是什麼：定義、類型與限制 |
 | 同上（`b0*.md`） | 拿來做什麼：使用者的題目 × AI（6 章） | AI 拿來做什麼：你的題目 × 哪一種 AI |
+| `lessons/research-workflow/` | 怎麼讀文獻（6 章，方法論） | 怎麼讀文獻：把資訊變成可以用的東西 |
+| 同上（`b0*.md`） | 怎麼找題目與掃描新技術（6 章） | 怎麼找題目：從明確題目到掃描新技術 |
 
 `lessons/using-claude/` 也是兩個分區共用一個資料夾：`[0-9][0-9]-*.md` 是觀念篇，
 `c[0-9][0-9]-[a-z]*.md` 是 Claude Code 操作篇（圖檔名用 `fc` 開頭，程式在
@@ -86,6 +88,20 @@ glob 分別是 `0[1-9]-*.md`、`b0[1-9]-*.md`、`c0[1-9]-*.md`，導讀各自是
 
 **這門教材會過時**（寫於 2026-12），所以刻意選了定義、分類與限制這些變動慢的角度，
 模型名稱與工具只在必要時提。改之前要重查。
+
+`lessons/research-workflow/` 是**一個資料夾兩個分區**（glob `0[1-9]-*.md` 與 `b0[1-9]-*.md`），
+主題是**方法論**：怎麼讀文獻、怎麼找題目。它刻意不講速讀技巧，講流程與判準，
+而且**每一章的例子都從這個 repo 做前面那幾門教材的真實過程裡拿，包括失敗的部分**
+（ERG9 那一輪、水生植物掛錯文獻那一筆、843 個基因都沒用）。
+
+這門課特有的三件事：
+- **數字是真的查出來的**（`code/scans.py`，2026-12-01 查 OpenAlex，結果存 `code/scans.json`）。
+  最重要的一組：**使用者的三個題目一年各 138／61／58 篇（20–46 小時讀得完），
+  而「機器學習」與「再生能源」整個領域是 311,604／71,116 篇（讀不完）——差四到五個數量級**。
+  這是第一分區第 1 章的骨幹。
+- **它產出了一支工具** `tools/litscan.py`（見後面同名的一節），章節裡直接教怎麼用。
+- **大部分內容標 `inference`**，因為工作流不是文獻結論。只有三筆有 DOI 的方法論文
+  （Keshav 2007 三次掠過、Wohlin 2014 滾雪球、PRISMA 2020）。
 
 `lessons/bmb171-phb/` 的素材是使用者上傳的 ChatGPT 對話整理（原檔留在該課的 `SOURCE.md`）。
 **模型在這個環境重跑不了**（沒有 BMB171 基因體、沒有 CarveMe、沒有網路），所以 `code/checks.py`
@@ -240,6 +256,32 @@ Folio 的上傳由 GitHub Actions（`.github/workflows/lessons.yml`）做，**�
     它的基因是 `RHTO_#####`（NP11 的 locus tag），不是使用者註解的 `g_#####`。
   - α-farnesene 是倍半萜，從 FPP 做；競爭者是油脂（搶乙醯輔酶 A）、ERG9／麥角固醇與類胡蘿蔔素（搶 FPP）。
   - 產物揮發，要用十二烷等有機相覆蓋收集，否則量到的產量嚴重低估。
+
+## `tools/litscan.py`（研究工作流教材產出的工具）
+
+用 OpenAlex 的公開介面掃文獻，只用標準庫，**不需要金鑰**。四個子指令：
+
+```bash
+python tools/litscan.py scan "anaerobic digestion machine learning"   # 一個題目的全景
+python tools/litscan.py snowball 10.1016/j.biortech.2021.126433        # 滾雪球（輸入 DOI）
+python tools/litscan.py rising "biogas" --as-of 2026                   # 哪些子主題在變熱
+python tools/litscan.py corrections <DOI> [<DOI> ...]                  # 查更正／撤稿
+```
+
+`--json <檔名>` 可以存檔（**一定要存**，OpenAlex 的數字每天在變，不存就沒辦法比較）。
+
+寫這支工具時踩過、已經修掉的三個坑，改它之前要知道：
+
+- **`corrections` 不能用「標題包含」比對**。〈Deep learning〉的每個字都包含在
+  〈Deep-learning-based ghost imaging〉裡面，所以會誤判。現在用 **Jaccard ≥ 0.7**，
+  而且**標題少於 3 個實詞就直接回報「沒辦法可靠比對」**，不給不可信的答案。
+- **`rising` 不能比總數**。「最近 3 年」和「之前 5 年」窗長不同，要比**每年平均**。
+  而且 **OpenAlex 裡已經有標為 2027 年的紀錄**，會把視窗推歪——所以有 `--as-of`。
+- **`scan` 的 triage 要處理小題目**。題目小到讀得完的時候，「佔你上限的百分比」會
+  大於 100%（例如 767%），話要換個講法，不能照印。
+
+`corrections` 的限制要記得講：**它只查 OpenAlex 標題裡帶 correction／retraction／erratum
+的條目，查不到不代表沒有更正。** 程式每次都會把這句印出來，不要拿掉。
 
 ## 這個 repo 的技能（`.claude/skills/`）
 

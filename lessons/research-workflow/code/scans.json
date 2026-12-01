@@ -1,0 +1,2581 @@
+{
+ "run_date": "2026-12-01",
+ "scans": {
+  "ad_ml": {
+   "zh": "沼氣廠 × 機器學習",
+   "query": "anaerobic digestion machine learning",
+   "loose": false,
+   "total": 531,
+   "years": {
+    "2014": 1,
+    "2016": 1,
+    "2017": 4,
+    "2018": 1,
+    "2019": 6,
+    "2020": 11,
+    "2021": 13,
+    "2022": 43,
+    "2023": 59,
+    "2024": 71,
+    "2025": 138,
+    "2026": 177
+   },
+   "venues": [
+    [
+     "Bioresource Technology",
+     38
+    ],
+    [
+     "SSRN Electronic Journal",
+     25
+    ],
+    [
+     "Chemical Engineering Journal",
+     13
+    ],
+    [
+     "Energy",
+     13
+    ],
+    [
+     "Elsevier eBooks",
+     12
+    ],
+    [
+     "Biomass and Bioenergy",
+     11
+    ],
+    [
+     "Zenodo (CERN European Organization for Nuclear Research)",
+     10
+    ],
+    [
+     "Journal of Environmental Management",
+     10
+    ],
+    [
+     "Journal of Cleaner Production",
+     10
+    ],
+    [
+     "The Science of The Total Environment",
+     10
+    ]
+   ],
+   "topics": [
+    [
+     "Anaerobic Digestion and Biogas Production",
+     363
+    ],
+    [
+     "Municipal Solid Waste Management",
+     25
+    ],
+    [
+     "Thermochemical Biomass Conversion Processes",
+     14
+    ],
+    [
+     "Wastewater Treatment and Nitrogen Removal",
+     13
+    ],
+    [
+     "Biofuel production and bioconversion",
+     11
+    ],
+    [
+     "Fault Detection and Control Systems",
+     9
+    ],
+    [
+     "Pharmaceutical and Antibiotic Environmental Impacts",
+     7
+    ],
+    [
+     "Microbial Fuel Cells and Bioremediation",
+     7
+    ],
+    [
+     "Wastewater Treatment and Reuse",
+     7
+    ],
+    [
+     "Food Waste Reduction and Sustainability",
+     5
+    ]
+   ],
+   "oa_true": 286,
+   "oa_false": 245,
+   "oa_share": 0.539,
+   "top_cited": [
+    {
+     "title": "Bacterial community structures are unique and resilient in full-scale bioenergy systems",
+     "year": 2011,
+     "cited": 543,
+     "doi": "10.1073/pnas.1015676108",
+     "venue": "Proceedings of the National Academy of Sciences",
+     "is_oa": true,
+     "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3053989",
+     "type": "article"
+    },
+    {
+     "title": "Application of machine learning methods for the prediction of organic solid waste treatment and recycling processes: A review",
+     "year": 2020,
+     "cited": 435,
+     "doi": "10.1016/j.biortech.2020.124114",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Application of machine learning in anaerobic digestion: Perspectives and challenges",
+     "year": 2021,
+     "cited": 340,
+     "doi": "10.1016/j.biortech.2021.126433",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0960852421017752",
+     "type": "review"
+    },
+    {
+     "title": "Prediction of anaerobic digestion performance and identification of critical operational parameters using machine learning algorithms",
+     "year": 2019,
+     "cited": 254,
+     "doi": "10.1016/j.biortech.2019.122495",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0960852419317250",
+     "type": "article"
+    },
+    {
+     "title": "Interpretable machine learning for predicting biomethane production in industrial-scale anaerobic co-digestion",
+     "year": 2019,
+     "cited": 244,
+     "doi": "10.1016/j.scitotenv.2019.134574",
+     "venue": "The Science of The Total Environment",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Predicting the performance of anaerobic digestion using machine learning algorithms and genomic data",
+     "year": 2021,
+     "cited": 230,
+     "doi": "10.1016/j.watres.2021.117182",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Review of explainable machine learning for anaerobic digestion",
+     "year": 2022,
+     "cited": 157,
+     "doi": "10.1016/j.biortech.2022.128468",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.biortech.2022.128468",
+     "type": "review"
+    },
+    {
+     "title": "The role of electrochemical properties of biochar to promote methane production in anaerobic digestion",
+     "year": 2022,
+     "cited": 134,
+     "doi": "10.1016/j.jclepro.2022.132296",
+     "venue": "Journal of Cleaner Production",
+     "is_oa": true,
+     "oa_url": "https://hdl.handle.net/11250/3003776",
+     "type": "article"
+    },
+    {
+     "title": "Prediction of biogas production of industrial scale anaerobic digestion plant by machine learning algorithms",
+     "year": 2023,
+     "cited": 132,
+     "doi": "10.1016/j.chemosphere.2023.138976",
+     "venue": "Chemosphere",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Optimisation and performance evaluation of response surface methodology (RSM), artificial neural network (ANN) and adaptive neuro-fuzzy inference system (ANFIS)",
+     "year": 2022,
+     "cited": 132,
+     "doi": "10.1016/j.energy.2022.126449",
+     "venue": "Energy",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.energy.2022.126449",
+     "type": "article"
+    },
+    {
+     "title": "Automated machine learning-based prediction of microplastics induced impacts on methane production in anaerobic digestion",
+     "year": 2022,
+     "cited": 129,
+     "doi": "10.1016/j.watres.2022.118975",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Artificial intelligence in wastewater treatment: Research trends and future perspectives through bibliometric analysis",
+     "year": 2024,
+     "cited": 128,
+     "doi": "10.1016/j.cscee.2024.100926",
+     "venue": "Case Studies in Chemical and Environmental Engineering",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.cscee.2024.100926",
+     "type": "article"
+    }
+   ],
+   "top_recent": [
+    {
+     "title": "Artificial intelligence in wastewater treatment: Research trends and future perspectives through bibliometric analysis",
+     "year": 2024,
+     "cited": 128,
+     "doi": "10.1016/j.cscee.2024.100926",
+     "venue": "Case Studies in Chemical and Environmental Engineering",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.cscee.2024.100926",
+     "type": "article"
+    },
+    {
+     "title": "Machine learning methods for the modelling and optimisation of biogas production from anaerobic digestion: a review",
+     "year": 2024,
+     "cited": 102,
+     "doi": "10.1007/s11356-024-32435-6",
+     "venue": "Environmental Science and Pollution Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Biofuel production for circular bioeconomy: Present scenario and future scope",
+     "year": 2024,
+     "cited": 91,
+     "doi": "10.1016/j.scitotenv.2024.172863",
+     "venue": "The Science of The Total Environment",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.scitotenv.2024.172863",
+     "type": "review"
+    },
+    {
+     "title": "Smart integrated biorefineries in bioeconomy: A concept toward zero-waste, emission reduction, and self-sufficient energy production",
+     "year": 2025,
+     "cited": 85,
+     "doi": "10.18331/brj2025.12.1.4",
+     "venue": "Biofuel Research Journal",
+     "is_oa": true,
+     "oa_url": "https://www.biofueljournal.com/article_216411_798d6b1dd46c739a48bff721253a955f.pdf",
+     "type": "article"
+    },
+    {
+     "title": "A machine learning assisted prediction of potential biochar and its applications in anaerobic digestion for valuable chemicals and energy recovery from organic ",
+     "year": 2024,
+     "cited": 76,
+     "doi": "10.1007/s43979-023-00078-0",
+     "venue": "Carbon Neutrality",
+     "is_oa": true,
+     "oa_url": "https://link.springer.com/content/pdf/10.1007/s43979-023-00078-0.pdf",
+     "type": "review"
+    },
+    {
+     "title": "Anaerobic digestion of lignocellulosic biomass: Process intensification and artificial intelligence",
+     "year": 2024,
+     "cited": 75,
+     "doi": "10.1016/j.rser.2024.115264",
+     "venue": "Renewable and Sustainable Energy Reviews",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Advances and Challenges in Anaerobic Digestion for Biogas Production: Policy, Technological, and Microbial Perspectives",
+     "year": 2025,
+     "cited": 66,
+     "doi": "10.3390/pr13113648",
+     "venue": "Processes",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.3390/pr13113648",
+     "type": "review"
+    },
+    {
+     "title": "Machine learning for high solid anaerobic digestion: Performance prediction and optimization",
+     "year": 2024,
+     "cited": 63,
+     "doi": "10.1016/j.biortech.2024.130665",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Agri-Waste Valorization: Pathways to Sustainable Bioenergy and Biochemical Innovation",
+     "year": 2025,
+     "cited": 62,
+     "doi": "10.1007/s43615-025-00688-z",
+     "venue": "Circular Economy and Sustainability",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Quantum Computing for Climate Resilience and Sustainability Challenges",
+     "year": 2024,
+     "cited": 62,
+     "doi": "10.1109/qce60285.2024.10289",
+     "venue": "IEEE International Conference on Quantum Computing and Engin",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2407.16296",
+     "type": "conference-paper"
+    },
+    {
+     "title": "Review of Advanced Technologies and Circular Pathways for Food Waste Valorization",
+     "year": 2025,
+     "cited": 58,
+     "doi": "10.1021/acs.jafc.5c03394",
+     "venue": "Journal of Agricultural and Food Chemistry",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Machine learning for enhancing prediction of biogas production and building a VFA/ALK soft sensor in full-scale dry anaerobic digestion of kitchen food waste",
+     "year": 2024,
+     "cited": 55,
+     "doi": "10.1016/j.jenvman.2024.123190",
+     "venue": "Journal of Environmental Management",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    }
+   ],
+   "triage": {
+    "papers_last_full_year": 138,
+    "minutes_per_paper": 20,
+    "hours_to_read_all": 46.0,
+    "workdays_to_read_all": 5.8,
+    "readable_per_year_at_3h_per_week": 468,
+    "share_you_can_read": 3.391,
+    "readable": true
+   }
+  },
+  "cw_nh4": {
+   "zh": "人工濕地 × 氨氮",
+   "query": "ammonia nitrogen removal constructed wetland",
+   "loose": false,
+   "total": 1092,
+   "years": {
+    "2015": 36,
+    "2016": 47,
+    "2017": 40,
+    "2018": 44,
+    "2019": 56,
+    "2020": 62,
+    "2021": 70,
+    "2022": 58,
+    "2023": 49,
+    "2024": 59,
+    "2025": 61,
+    "2026": 56
+   },
+   "venues": [
+    [
+     "Ecological Engineering",
+     88
+    ],
+    [
+     "Bioresource Technology",
+     50
+    ],
+    [
+     "Water Science & Technology",
+     40
+    ],
+    [
+     "Environmental Science and Pollution Research",
+     31
+    ],
+    [
+     "The Science of The Total Environment",
+     29
+    ],
+    [
+     "Journal of Environmental Management",
+     26
+    ],
+    [
+     "Water",
+     25
+    ],
+    [
+     "Water Research",
+     24
+    ],
+    [
+     "Journal of Water Process Engineering",
+     23
+    ],
+    [
+     "Chemical Engineering Journal",
+     21
+    ]
+   ],
+   "topics": [
+    [
+     "Constructed Wetlands for Wastewater Treatment",
+     995
+    ],
+    [
+     "Microbial Fuel Cells and Bioremediation",
+     26
+    ],
+    [
+     "Wastewater Treatment and Nitrogen Removal",
+     22
+    ],
+    [
+     "Urban Stormwater Management Solutions",
+     12
+    ],
+    [
+     "Advanced oxidation water treatment",
+     4
+    ],
+    [
+     "Pharmaceutical and Antibiotic Environmental Impacts",
+     4
+    ],
+    [
+     "Microplastics and Plastic Pollution",
+     4
+    ],
+    [
+     "Wastewater Treatment and Reuse",
+     3
+    ],
+    [
+     "Landfill Environmental Impact Studies",
+     3
+    ],
+    [
+     "Phosphorus and nutrient management",
+     3
+    ]
+   ],
+   "oa_true": 343,
+   "oa_false": 749,
+   "oa_share": 0.314,
+   "top_cited": [
+    {
+     "title": "Removal of nutrients in various types of constructed wetlands",
+     "year": 2006,
+     "cited": 3316,
+     "doi": "10.1016/j.scitotenv.2006.09.014",
+     "venue": "The Science of The Total Environment",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Constructed Wetlands for Wastewater Treatment: Five Decades of Experience",
+     "year": 2010,
+     "cited": 1501,
+     "doi": "10.1021/es101403q",
+     "venue": "Environmental Science & Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Horizontal sub-surface flow and hybrid constructed wetlands systems for wastewater treatment",
+     "year": 2005,
+     "cited": 1145,
+     "doi": "10.1016/j.ecoleng.2005.07.010",
+     "venue": "Ecological Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "The use of hybrid constructed wetlands for wastewater treatment with special attention to nitrogen removal: A review of a recent development",
+     "year": 2013,
+     "cited": 615,
+     "doi": "10.1016/j.watres.2013.05.029",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Nitrogen and Phosphorus Recovery from Wastewater",
+     "year": 2015,
+     "cited": 373,
+     "doi": "10.1007/s40726-015-0013-1",
+     "venue": "Current Pollution Reports",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "A review on removing antibiotics and antibiotic resistance genes from wastewater by constructed wetlands: Performance and microbial response",
+     "year": 2019,
+     "cited": 370,
+     "doi": "10.1016/j.envpol.2019.112996",
+     "venue": "Environmental Pollution",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Quantitative response relationships between nitrogen transformation rates and nitrogen functional genes in a tidal flow constructed wetland under C/N ratio cons",
+     "year": 2014,
+     "cited": 352,
+     "doi": "10.1016/j.watres.2014.06.035",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Electricity production and evolution of microbial community in the constructed wetland-microbial fuel cell",
+     "year": 2018,
+     "cited": 351,
+     "doi": "10.1016/j.cej.2018.02.003",
+     "venue": "Chemical Engineering Journal",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Nanoplastics Disturb Nitrogen Removal in Constructed Wetlands: Responses of Microbes and Macrophytes",
+     "year": 2020,
+     "cited": 320,
+     "doi": "10.1021/acs.est.0c03324",
+     "venue": "Environmental Science & Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Enhancement of nitrogen removal in towery hybrid constructed wetland to treat domestic wastewater for small rural communities",
+     "year": 2009,
+     "cited": 313,
+     "doi": "10.1016/j.ecoleng.2009.03.009",
+     "venue": "Ecological Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Treatment of landfill leachate using an aerated, horizontal subsurface-flow constructed wetland",
+     "year": 2007,
+     "cited": 282,
+     "doi": "10.1016/j.scitotenv.2006.12.030",
+     "venue": "The Science of The Total Environment",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0048969706009600",
+     "type": "article"
+    },
+    {
+     "title": "Natural pyrite to enhance simultaneous long-term nitrogen and phosphorus removal in constructed wetland: Three years of pilot study",
+     "year": 2018,
+     "cited": 273,
+     "doi": "10.1016/j.watres.2018.10.037",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    }
+   ],
+   "top_recent": [
+    {
+     "title": "New insights into substrates shaped nutrients removal, species interactions and community assembly mechanisms in tidal flow constructed wetlands treating low ca",
+     "year": 2024,
+     "cited": 77,
+     "doi": "10.1016/j.watres.2024.121600",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "A new insight on simultaneous water purification and greenhouse gas reduction by constructing sulfur-siderite driven autotrophic denitrification pathways in con",
+     "year": 2025,
+     "cited": 55,
+     "doi": "10.1016/j.watres.2025.123130",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Enhancing total nitrogen removal in constructed wetlands: A Comparative study of iron ore and biochar amendments",
+     "year": 2024,
+     "cited": 34,
+     "doi": "10.1016/j.jenvman.2024.121873",
+     "venue": "Journal of Environmental Management",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0301479724018590",
+     "type": "article"
+    },
+    {
+     "title": "A critical review on the application of pyrite in constructed wetlands: Contaminants removal and mechanism",
+     "year": 2024,
+     "cited": 34,
+     "doi": "10.1016/j.jwpe.2024.105353",
+     "venue": "Journal of Water Process Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Constructed wetland treating mine drainage wastewater: Performance and microbial mechanisms",
+     "year": 2024,
+     "cited": 30,
+     "doi": "10.1016/j.jwpe.2024.105244",
+     "venue": "Journal of Water Process Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Circular bioeconomy approaches for livestock manure and post-consumer wastes: opportunities for biofertilizers and bioenergy",
+     "year": 2025,
+     "cited": 29,
+     "doi": "10.1093/af/vfaf017",
+     "venue": "Animal Frontiers",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1093/af/vfaf017",
+     "type": "article"
+    },
+    {
+     "title": "Enhanced electron transfer for the improvement of nitrogen removal efficiency and N2O reduction at low temperatures",
+     "year": 2024,
+     "cited": 29,
+     "doi": "10.1016/j.watres.2024.122993",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Porous red mud ceramsite for aquatic phosphorus removal: Application in constructed wetlands",
+     "year": 2024,
+     "cited": 29,
+     "doi": "10.1016/j.envpol.2024.124688",
+     "venue": "Environmental Pollution",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.2139/ssrn.4796321",
+     "type": "article"
+    },
+    {
+     "title": "Insights into carbon-neutral treatment of rural wastewater by constructed wetlands: A review of current development and future direction",
+     "year": 2024,
+     "cited": 28,
+     "doi": "10.1016/j.envres.2024.119796",
+     "venue": "Environmental Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Enhanced nitrogen removal in constructed wetlands with multivalent manganese oxides: Mechanisms underlying ammonium oxidation processes",
+     "year": 2024,
+     "cited": 27,
+     "doi": "10.1016/j.watres.2024.122490",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Investigating the effect of hydraulic residence time, artificial aeration and plants presence on different constructed wetland designs treating oil industry eff",
+     "year": 2024,
+     "cited": 26,
+     "doi": "10.1016/j.jenvman.2024.122348",
+     "venue": "Journal of Environmental Management",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Biochar from co-pyrolysis of biological sludge and sawdust in comparison with the conventional filling media of vertical-flow constructed wetlands for the treat",
+     "year": 2024,
+     "cited": 24,
+     "doi": "10.2166/wst.2024.056",
+     "venue": "Water Science & Technology",
+     "is_oa": true,
+     "oa_url": "https://iwaponline.com/wst/article-pdf/89/5/1252/1381241/wst089051252.pdf",
+     "type": "article"
+    }
+   ],
+   "triage": {
+    "papers_last_full_year": 61,
+    "minutes_per_paper": 20,
+    "hours_to_read_all": 20.3,
+    "workdays_to_read_all": 2.5,
+    "readable_per_year_at_3h_per_week": 468,
+    "share_you_can_read": 7.672,
+    "readable": true
+   }
+  },
+  "rhoto": {
+   "zh": "紅酵母",
+   "query": "Rhodotorula toruloides",
+   "loose": false,
+   "total": 381,
+   "years": {
+    "2015": 8,
+    "2016": 8,
+    "2017": 9,
+    "2018": 14,
+    "2019": 15,
+    "2020": 20,
+    "2021": 26,
+    "2022": 25,
+    "2023": 38,
+    "2024": 32,
+    "2025": 58,
+    "2026": 66
+   },
+   "venues": [
+    [
+     "Figshare",
+     15
+    ],
+    [
+     "Microbial Cell Factories",
+     11
+    ],
+    [
+     "The Journal of General and Applied Microbiology",
+     10
+    ],
+    [
+     "Biotechnology for Biofuels and Bioproducts",
+     10
+    ],
+    [
+     "FEMS Yeast Research",
+     10
+    ],
+    [
+     "Applied Microbiology and Biotechnology",
+     9
+    ],
+    [
+     "Bioresource Technology",
+     8
+    ],
+    [
+     "Biotechnology Letters",
+     7
+    ],
+    [
+     "Journal of Fungi",
+     7
+    ],
+    [
+     "SSRN Electronic Journal",
+     7
+    ]
+   ],
+   "topics": [
+    [
+     "Microbial Metabolic Engineering and Bioproduction",
+     102
+    ],
+    [
+     "Fungal and yeast genetics research",
+     76
+    ],
+    [
+     "Biofuel production and bioconversion",
+     30
+    ],
+    [
+     "Microbial Metabolism and Applications",
+     30
+    ],
+    [
+     "Algal biology and biofuel production",
+     29
+    ],
+    [
+     "Yeasts and Rust Fungi Studies",
+     20
+    ],
+    [
+     "Enzyme Catalysis and Immobilization",
+     9
+    ],
+    [
+     "Enzyme Production and Characterization",
+     9
+    ],
+    [
+     "Aquaculture Nutrition and Growth",
+     5
+    ],
+    [
+     "Polysaccharides Composition and Applications",
+     5
+    ]
+   ],
+   "oa_true": 266,
+   "oa_false": 115,
+   "oa_share": 0.698,
+   "top_cited": [
+    {
+     "title": "Oily yeasts as oleaginous cell factories",
+     "year": 2011,
+     "cited": 643,
+     "doi": "10.1007/s00253-011-3200-z",
+     "venue": "Applied Microbiology and Biotechnology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Oil production by oleaginous yeasts using the hydrolysate from pretreatment of wheat straw with dilute sulfuric acid",
+     "year": 2011,
+     "cited": 494,
+     "doi": "10.1016/j.biortech.2011.02.081",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "COENZYME Q SYSTEM IN THE CLASSIFICATION OF THE YEAST GENERA RHODOTORULA AND CRYPTOCOCCUS, AND THE YEAST-LIKE GENERA SPOROBOLOMYCES AND RHODOSPORIDIUM",
+     "year": 1973,
+     "cited": 288,
+     "doi": "10.2323/jgam.19.59",
+     "venue": "The Journal of General and Applied Microbiology",
+     "is_oa": true,
+     "oa_url": "https://www.jstage.jst.go.jp/article/jgam1955/19/1/19_1_59/_pdf",
+     "type": "article"
+    },
+    {
+     "title": "The Engineering Potential of Rhodosporidium toruloides as a Workhorse for Biotechnological Applications",
+     "year": 2017,
+     "cited": 257,
+     "doi": "10.1016/j.tibtech.2017.10.013",
+     "venue": "Trends in biotechnology",
+     "is_oa": true,
+     "oa_url": "http://hdl.handle.net/10044/1/53422",
+     "type": "review"
+    },
+    {
+     "title": "Recent advances in systems and synthetic biology approaches for developing novel cell-factories in non-conventional yeasts",
+     "year": 2021,
+     "cited": 243,
+     "doi": "10.1016/j.biotechadv.2021.107695",
+     "venue": "Biotechnology Advances",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Deep eutectic solvent pretreatment enabling full utilization of switchgrass",
+     "year": 2018,
+     "cited": 222,
+     "doi": "10.1016/j.biortech.2018.04.058",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "The history, state of the art and future prospects for oleaginous yeast research",
+     "year": 2021,
+     "cited": 210,
+     "doi": "10.1186/s12934-021-01712-1",
+     "venue": "Microbial Cell Factories",
+     "is_oa": true,
+     "oa_url": "https://microbialcellfactories.biomedcentral.com/track/pdf/10.1186/s12934-021-01712-1",
+     "type": "review"
+    },
+    {
+     "title": "STUDIES ON THE SEXUALITY OF RHODOTORULA",
+     "year": 1967,
+     "cited": 178,
+     "doi": "10.2323/jgam.13.167",
+     "venue": "The Journal of General and Applied Microbiology",
+     "is_oa": true,
+     "oa_url": "https://www.jstage.jst.go.jp/article/jgam1955/13/2/13_2_167/_pdf",
+     "type": "article"
+    },
+    {
+     "title": "C/N ratio and carbon source-dependent lipid production profiling in Rhodotorula toruloides",
+     "year": 2020,
+     "cited": 170,
+     "doi": "10.1007/s00253-020-10386-5",
+     "venue": "Applied Microbiology and Biotechnology",
+     "is_oa": true,
+     "oa_url": "https://link.springer.com/content/pdf/10.1007/s00253-020-10386-5.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Occurrence and Diversity of Yeasts in the Mid-Atlantic Ridge Hydrothermal Fields Near the Azores Archipelago",
+     "year": 2005,
+     "cited": 152,
+     "doi": "10.1007/s00248-005-0195-y",
+     "venue": "Microbial Ecology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Functional genomics of lipid metabolism in the oleaginous yeast Rhodosporidium toruloides",
+     "year": 2018,
+     "cited": 149,
+     "doi": "10.7554/elife.32110",
+     "venue": "eLife",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.7554/elife.32110",
+     "type": "article"
+    },
+    {
+     "title": "Production of plant-specific flavones baicalein and scutellarein in an engineered E. coli from available phenylalanine and tyrosine",
+     "year": 2018,
+     "cited": 139,
+     "doi": "10.1016/j.ymben.2018.11.008",
+     "venue": "Metabolic Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    }
+   ],
+   "top_recent": [
+    {
+     "title": "Toward rapid and efficient utilization of nonconventional substrates by nonconventional yeast strains",
+     "year": 2024,
+     "cited": 39,
+     "doi": "10.1016/j.copbio.2023.103059",
+     "venue": "Current Opinion in Biotechnology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0958166923001696",
+     "type": "review"
+    },
+    {
+     "title": "Recent advances in genetic engineering and chemical production in yeast species",
+     "year": 2025,
+     "cited": 33,
+     "doi": "10.1093/femsyr/foaf009",
+     "venue": "FEMS Yeast Research",
+     "is_oa": true,
+     "oa_url": "https://academic.oup.com/femsyr/advance-article-pdf/doi/10.1093/femsyr/foaf009/62411390/foaf009.pdf",
+     "type": "review"
+    },
+    {
+     "title": "Engineering non-conventional yeast Rhodotorula toruloides for ergothioneine production",
+     "year": 2024,
+     "cited": 28,
+     "doi": "10.1186/s13068-024-02516-2",
+     "venue": "Biotechnology for Biofuels and Bioproducts",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1186/s13068-024-02516-2",
+     "type": "article"
+    },
+    {
+     "title": "Nitrogen starvation causes lipid remodeling in Rhodotorula toruloides",
+     "year": 2024,
+     "cited": 26,
+     "doi": "10.1186/s12934-024-02414-0",
+     "venue": "Microbial Cell Factories",
+     "is_oa": true,
+     "oa_url": "https://microbialcellfactories.biomedcentral.com/counter/pdf/10.1186/s12934-024-02414-0",
+     "type": "article"
+    },
+    {
+     "title": "Supercritical carbon dioxide extraction of lipids and carotenoids from Rhodotorula toruloides CBS 14 in comparison with conventional extraction methods",
+     "year": 2025,
+     "cited": 21,
+     "doi": "10.1186/s13068-025-02632-7",
+     "venue": "Biotechnology for Biofuels and Bioproducts",
+     "is_oa": true,
+     "oa_url": "https://biotechnologyforbiofuels.biomedcentral.com/counter/pdf/10.1186/s13068-025-02632-7",
+     "type": "article"
+    },
+    {
+     "title": "Metabolic Engineering of Rhodotorula toruloides for the Production of Linalool",
+     "year": 2025,
+     "cited": 16,
+     "doi": "10.1021/acs.jafc.4c12081",
+     "venue": "Journal of Agricultural and Food Chemistry",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Microbial synthesis and extraction of value-added metabolites by Rhodotorula toruloides from waste stream: a sustainable approach",
+     "year": 2025,
+     "cited": 15,
+     "doi": "10.1186/s12934-025-02752-7",
+     "venue": "Microbial Cell Factories",
+     "is_oa": true,
+     "oa_url": "https://microbialcellfactories.biomedcentral.com/counter/pdf/10.1186/s12934-025-02752-7",
+     "type": "review"
+    },
+    {
+     "title": "De Novo Biosynthesis of 2-Phenylethanol by Metabolic Engineering the Oleaginous Yeast Rhodotorula toruloides",
+     "year": 2024,
+     "cited": 15,
+     "doi": "10.1021/acs.jafc.4c07705",
+     "venue": "Journal of Agricultural and Food Chemistry",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Efficient sugar utilization and high tolerance to inhibitors enable Rhodotorula toruloides C23 to robustly produce lipid and carotenoid from lignocellulosic fee",
+     "year": 2024,
+     "cited": 15,
+     "doi": "10.1016/j.biortech.2024.131146",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Dual-Regulation in Peroxisome and Cytoplasm toward Efficient Limonene Biosynthesis with Rhodotorula toruloides",
+     "year": 2024,
+     "cited": 15,
+     "doi": "10.1021/acssynbio.4c00306",
+     "venue": "ACS Synthetic Biology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Engineering oleaginous yeast Rhodotorula toruloides for production of alkanes and alkenes",
+     "year": 2025,
+     "cited": 14,
+     "doi": "10.1016/j.ymben.2025.05.003",
+     "venue": "Metabolic Engineering",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Cell envelope and stress-responsive pathways underlie an evolved oleaginous Rhodotorula toruloides strain multi-stress tolerance",
+     "year": 2024,
+     "cited": 14,
+     "doi": "10.1186/s13068-024-02518-0",
+     "venue": "Biotechnology for Biofuels and Bioproducts",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1186/s13068-024-02518-0",
+     "type": "article"
+    }
+   ],
+   "triage": {
+    "papers_last_full_year": 58,
+    "minutes_per_paper": 20,
+    "hours_to_read_all": 19.3,
+    "workdays_to_read_all": 2.4,
+    "readable_per_year_at_3h_per_week": 468,
+    "share_you_can_read": 8.069,
+    "readable": true
+   }
+  },
+  "renewable": {
+   "zh": "再生能源（整個領域）",
+   "query": "renewable energy",
+   "loose": false,
+   "total": 571450,
+   "years": {
+    "2016": 20400,
+    "2017": 22985,
+    "2018": 25136,
+    "2019": 28662,
+    "2020": 32112,
+    "2021": 35061,
+    "2022": 38555,
+    "2023": 46285,
+    "2024": 58882,
+    "2025": 76628,
+    "2026": 71116,
+    "2027": 28
+   },
+   "venues": [
+    [
+     "SSRN Electronic Journal",
+     10210
+    ],
+    [
+     "Energies",
+     10142
+    ],
+    [
+     "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+     8618
+    ],
+    [
+     "Zenodo (CERN European Organization for Nuclear Research)",
+     7669
+    ],
+    [
+     "Elsevier eBooks",
+     6549
+    ],
+    [
+     "Springer eBooks",
+     6200
+    ],
+    [
+     "Renewable Energy",
+     5654
+    ],
+    [
+     "Energy",
+     5639
+    ],
+    [
+     "Renewable and Sustainable Energy Reviews",
+     5321
+    ],
+    [
+     "ECS Meeting Abstracts",
+     5163
+    ]
+   ],
+   "topics": [
+    [
+     "Hybrid Renewable Energy Systems",
+     24917
+    ],
+    [
+     "Integrated Energy Systems Optimization",
+     21504
+    ],
+    [
+     "Microgrid Control and Optimization",
+     21282
+    ],
+    [
+     "Electric Power System Optimization",
+     18214
+    ],
+    [
+     "Renewable energy and sustainable power systems",
+     18012
+    ],
+    [
+     "Energy, Environment, Economic Growth",
+     15847
+    ],
+    [
+     "Smart Grid Energy Management",
+     14975
+    ],
+    [
+     "Renewable Energy and Sustainability",
+     12586
+    ],
+    [
+     "Power Systems and Renewable Energy",
+     12360
+    ],
+    [
+     "Wind Energy Research and Development",
+     10496
+    ]
+   ],
+   "oa_true": 290105,
+   "oa_false": 281345,
+   "oa_share": 0.508,
+   "top_cited": [
+    {
+     "title": "Electrical Energy Storage for the Grid: A Battery of Choices",
+     "year": 2011,
+     "cited": 16372,
+     "doi": "10.1126/science.1212741",
+     "venue": "Science",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "The Li-Ion Rechargeable Battery: A Perspective",
+     "year": 2013,
+     "cited": 11052,
+     "doi": "10.1021/ja3091438",
+     "venue": "Journal of the American Chemical Society",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Powering the planet: Chemical challenges in solar energy utilization",
+     "year": 2006,
+     "cited": 9474,
+     "doi": "10.1073/pnas.0603395103",
+     "venue": "Proceedings of the National Academy of Sciences",
+     "is_oa": true,
+     "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1635072/",
+     "type": "article"
+    },
+    {
+     "title": "Fractional Brownian Motions, Fractional Noises and Applications",
+     "year": 1968,
+     "cited": 8902,
+     "doi": "10.1137/1010093",
+     "venue": "SIAM Review",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Towards greener and more sustainable batteries for electrical energy storage",
+     "year": 2014,
+     "cited": 8373,
+     "doi": "10.1038/nchem.2085",
+     "venue": "Nature Chemistry",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Microalgae for biodiesel production and other applications: A review",
+     "year": 2009,
+     "cited": 6959,
+     "doi": "10.1016/j.rser.2009.07.020",
+     "venue": "Renewable and Sustainable Energy Reviews",
+     "is_oa": true,
+     "oa_url": "http://hdl.handle.net/10400.22/10059",
+     "type": "review"
+    },
+    {
+     "title": "A literature and practice review to develop sustainable business model archetypes",
+     "year": 2013,
+     "cited": 6818,
+     "doi": "10.1016/j.jclepro.2013.11.039",
+     "venue": "Journal of Cleaner Production",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.jclepro.2013.11.039",
+     "type": "article"
+    },
+    {
+     "title": "A comprehensive review on PEM water electrolysis",
+     "year": 2013,
+     "cited": 6464,
+     "doi": "10.1016/j.ijhydene.2013.01.151",
+     "venue": "International Journal of Hydrogen Energy",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Nanomaterials for Rechargeable Lithium Batteries",
+     "year": 2008,
+     "cited": 6357,
+     "doi": "10.1002/anie.200702505",
+     "venue": "Angewandte Chemie International Edition",
+     "is_oa": true,
+     "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.200702505",
+     "type": "article"
+    },
+    {
+     "title": "Energy production from biomass (part 1): overview of biomass",
+     "year": 2002,
+     "cited": 6214,
+     "doi": "10.1016/s0960-8524(01)00118-3",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Noble metal-free hydrogen evolution catalysts for water splitting",
+     "year": 2015,
+     "cited": 6158,
+     "doi": "10.1039/c4cs00448e",
+     "venue": "Chemical Society Reviews",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Biofuels from microalgae—A review of technologies for production, processing, and extractions of biofuels and co-products",
+     "year": 2009,
+     "cited": 5993,
+     "doi": "10.1016/j.rser.2009.10.009",
+     "venue": "Renewable and Sustainable Energy Reviews",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    }
+   ],
+   "top_recent": [
+    {
+     "title": "The Sustainable Development Goals Report 2025",
+     "year": 2025,
+     "cited": 976,
+     "doi": "10.18356/9789211071597",
+     "venue": "The Sustainable development goals report",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "book"
+    },
+    {
+     "title": "Hydrogen as an alternative fuel: A comprehensive review of challenges and opportunities in production, storage, and transportation",
+     "year": 2025,
+     "cited": 914,
+     "doi": "10.1016/j.ijhydene.2025.01.033",
+     "venue": "International Journal of Hydrogen Energy",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.ijhydene.2025.01.033",
+     "type": "review"
+    },
+    {
+     "title": "10,000-h-stable intermittent alkaline seawater electrolysis",
+     "year": 2025,
+     "cited": 641,
+     "doi": "10.1038/s41586-025-08610-1",
+     "venue": "Nature",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Advancing energy storage: The future trajectory of lithium-ion battery technologies",
+     "year": 2025,
+     "cited": 616,
+     "doi": "10.1016/j.est.2025.116511",
+     "venue": "Journal of Energy Storage",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.est.2025.116511",
+     "type": "review"
+    },
+    {
+     "title": "Lithium-ion batteries and the future of sustainable energy: A comprehensive review",
+     "year": 2025,
+     "cited": 587,
+     "doi": "10.1016/j.rser.2025.115971",
+     "venue": "Renewable and Sustainable Energy Reviews",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.rser.2025.115971",
+     "type": "review"
+    },
+    {
+     "title": "Proton Exchange Membrane (PEM) Water Electrolysis: Cell-Level Considerations for Gigawatt-Scale Deployment",
+     "year": 2025,
+     "cited": 520,
+     "doi": "10.1021/acs.chemrev.3c00904",
+     "venue": "Chemical Reviews",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1021/acs.chemrev.3c00904",
+     "type": "review"
+    },
+    {
+     "title": "Hydrogen Storage Technology, and Its Challenges: A Review",
+     "year": 2025,
+     "cited": 399,
+     "doi": "10.3390/catal15030260",
+     "venue": "Catalysts",
+     "is_oa": true,
+     "oa_url": "https://www.mdpi.com/2073-4344/15/3/260/pdf?version=1741661400",
+     "type": "review"
+    },
+    {
+     "title": "Battery technologies for grid-scale energy storage",
+     "year": 2025,
+     "cited": 394,
+     "doi": "10.1038/s44359-025-00067-9",
+     "venue": "Nature Reviews Clean Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Hydrogen as a clean energy carrier: advancements, challenges, and its role in a sustainable energy future",
+     "year": 2025,
+     "cited": 366,
+     "doi": "10.1093/ce/zkae112",
+     "venue": "Clean Energy",
+     "is_oa": true,
+     "oa_url": "https://academic.oup.com/ce/advance-article-pdf/doi/10.1093/ce/zkae112/61323958/zkae112.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Techno-economic analysis of hydrogen production: Costs, policies, and scalability in the transition to net-zero",
+     "year": 2025,
+     "cited": 356,
+     "doi": "10.1016/j.ijhydene.2025.04.013",
+     "venue": "International Journal of Hydrogen Energy",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2502.12211",
+     "type": "article"
+    },
+    {
+     "title": "Integrating artificial intelligence in energy transition: A comprehensive review",
+     "year": 2025,
+     "cited": 347,
+     "doi": "10.1016/j.esr.2024.101600",
+     "venue": "Energy Strategy Reviews",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.esr.2024.101600",
+     "type": "review"
+    },
+    {
+     "title": "Reorientation of Sharia Stock Regulations: Integrating Taṣarrufāt al-Rasūl and Maqāṣid al-Sharī‘ah for Justice and Sustainability",
+     "year": 2025,
+     "cited": 338,
+     "doi": "10.52783/jisem.v10i10s.1341",
+     "venue": "Journal of Information Systems Engineering & Management",
+     "is_oa": true,
+     "oa_url": "https://jisem-journal.com/index.php/journal/article/download/1341/511",
+     "type": "article"
+    }
+   ],
+   "triage": {
+    "papers_last_full_year": 71116,
+    "minutes_per_paper": 20,
+    "hours_to_read_all": 23705.3,
+    "workdays_to_read_all": 2963.2,
+    "readable_per_year_at_3h_per_week": 468,
+    "share_you_can_read": 0.007,
+    "readable": false
+   }
+  },
+  "ml": {
+   "zh": "機器學習（整個領域）",
+   "query": "machine learning",
+   "loose": false,
+   "total": 1569740,
+   "years": {
+    "2016": 20905,
+    "2017": 29681,
+    "2018": 46100,
+    "2019": 66810,
+    "2020": 87920,
+    "2021": 108087,
+    "2022": 126552,
+    "2023": 161047,
+    "2024": 208340,
+    "2025": 286292,
+    "2026": 311604,
+    "2027": 171
+   },
+   "venues": [
+    [
+     "Zenodo (CERN European Organization for Nuclear Research)",
+     39235
+    ],
+    [
+     "arXiv",
+     35330
+    ],
+    [
+     "SSRN Electronic Journal",
+     24441
+    ],
+    [
+     "Lecture notes in computer science",
+     22593
+    ],
+    [
+     "Lecture notes in networks and systems",
+     15460
+    ],
+    [
+     "Scientific Reports",
+     12217
+    ],
+    [
+     "CRC Press eBooks",
+     11440
+    ],
+    [
+     "IEEE Access",
+     10582
+    ],
+    [
+     "Springer eBooks",
+     9323
+    ],
+    [
+     "Research Square",
+     8849
+    ]
+   ],
+   "topics": [
+    [
+     "Artificial Intelligence in Healthcare",
+     49005
+    ],
+    [
+     "Network Security and Intrusion Detection",
+     33891
+    ],
+    [
+     "Smart Agriculture and AI",
+     28736
+    ],
+    [
+     "Machine Learning in Materials Science",
+     25778
+    ],
+    [
+     "Sentiment Analysis and Opinion Mining",
+     17937
+    ],
+    [
+     "Privacy-Preserving Technologies in Data",
+     17088
+    ],
+    [
+     "Computational Drug Discovery Methods",
+     16326
+    ],
+    [
+     "Stock Market Forecasting Methods",
+     14946
+    ],
+    [
+     "Artificial Intelligence in Healthcare and Education",
+     14294
+    ],
+    [
+     "Advanced Neural Network Applications",
+     13926
+    ]
+   ],
+   "oa_true": 915300,
+   "oa_false": 654440,
+   "oa_share": 0.583,
+   "top_cited": [
+    {
+     "title": "Random Forests",
+     "year": 2001,
+     "cited": 172155,
+     "doi": "10.1023/a:1010933404324",
+     "venue": "Machine Learning",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Deep learning",
+     "year": 2015,
+     "cited": 112525,
+     "doi": "10.1038/nature14539",
+     "venue": "Nature",
+     "is_oa": true,
+     "oa_url": "https://hal.science/hal-04206682",
+     "type": "review"
+    },
+    {
+     "title": "XGBoost: A Scalable Tree Boosting System",
+     "year": 2016,
+     "cited": 77843,
+     "doi": "10.1145/2939672.2939785",
+     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+     "is_oa": true,
+     "oa_url": "https://dl.acm.org/ft_gateway.cfm?id=2939785&type=pdf",
+     "type": "conference-paper"
+    },
+    {
+     "title": "Support-Vector Networks",
+     "year": 1995,
+     "cited": 74258,
+     "doi": "10.1007/bf00994018",
+     "venue": "Machine Learning",
+     "is_oa": true,
+     "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Scikit-learn: Machine Learning in Python",
+     "year": 2011,
+     "cited": 71347,
+     "doi": null,
+     "venue": "Journal of Machine Learning Research",
+     "is_oa": true,
+     "oa_url": "https://dl.acm.org/citation.cfm?id=1953048.2078195",
+     "type": "article"
+    },
+    {
+     "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+     "year": 2019,
+     "cited": 68228,
+     "doi": "10.48550/arxiv.1912.01703",
+     "venue": "neural information processing systems",
+     "is_oa": true,
+     "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
+     "type": "conference-paper"
+    },
+    {
+     "title": "Scikit-learn: Machine Learning in Python",
+     "year": 2012,
+     "cited": 53021,
+     "doi": "10.48550/arxiv.1201.0490",
+     "venue": "ORBi (University of Liège)",
+     "is_oa": true,
+     "oa_url": "https://orbi.uliege.be/handle/2268/225787",
+     "type": "preprint"
+    },
+    {
+     "title": "Pattern Recognition and Machine Learning",
+     "year": 2006,
+     "cited": 52352,
+     "doi": "10.1007/978-0-387-45528-0",
+     "venue": "Springer eBooks",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "book"
+    },
+    {
+     "title": "Dropout: a simple way to prevent neural networks from overfitting",
+     "year": 2014,
+     "cited": 52092,
+     "doi": null,
+     "venue": "Journal of Machine Learning Research",
+     "is_oa": true,
+     "oa_url": "https://jmlr.csail.mit.edu/papers/volume15/srivastava14a/srivastava14a.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Highly accurate protein structure prediction with AlphaFold",
+     "year": 2021,
+     "cited": 51875,
+     "doi": "10.1038/s41586-021-03819-2",
+     "venue": "Nature",
+     "is_oa": true,
+     "oa_url": "https://www.nature.com/articles/s41586-021-03819-2.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Genetic Algorithms in Search, Optimization & Machine Learning",
+     "year": 1989,
+     "cited": 40026,
+     "doi": null,
+     "venue": "",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "LIBSVM: A library for support vector machines",
+     "year": 2011,
+     "cited": 34573,
+     "doi": "10.1145/1961189.1961199",
+     "venue": "ACM Transactions on Intelligent Systems and Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    }
+   ],
+   "top_recent": [
+    {
+     "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+     "year": 2025,
+     "cited": 1883,
+     "doi": "10.1136/bmj-2024-082505",
+     "venue": "BMJ",
+     "is_oa": true,
+     "oa_url": "https://www.bmj.com/content/bmj/388/bmj-2024-082505.full.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+     "year": 2025,
+     "cited": 1419,
+     "doi": "10.1101/2025.06.14.659707",
+     "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+     "is_oa": true,
+     "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/06/18/2025.06.14.659707.full.pdf",
+     "type": "preprint"
+    },
+    {
+     "title": "A foundation model for atomistic materials chemistry",
+     "year": 2025,
+     "cited": 1379,
+     "doi": "10.1063/5.0297006",
+     "venue": "The Journal of Chemical Physics",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1063/5.0297006",
+     "type": "article"
+    },
+    {
+     "title": "Global soil pollution by toxic metals threatens agriculture and human health",
+     "year": 2025,
+     "cited": 1242,
+     "doi": "10.1126/science.adr5214",
+     "venue": "Science",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning",
+     "year": 2025,
+     "cited": 1054,
+     "doi": "10.1109/taslpro.2025.3606231",
+     "venue": "IEEE Transactions on Audio Speech and Language Processing",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2308.08747",
+     "type": "article"
+    },
+    {
+     "title": "From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge",
+     "year": 2025,
+     "cited": 1025,
+     "doi": "10.18653/v1/2025.emnlp-main.138",
+     "venue": "Conference on Empirical Methods in Natural Language Processi",
+     "is_oa": true,
+     "oa_url": "https://aclanthology.org/2025.emnlp-main.138.pdf",
+     "type": "conference-paper"
+    },
+    {
+     "title": "Automated Design of Agentic Systems",
+     "year": 2025,
+     "cited": 891,
+     "doi": "10.48550/arxiv.2408.08435",
+     "venue": "International Conference on Learning Representations",
+     "is_oa": true,
+     "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/36b7acf6f6010652b3f2a433774a66fe-Paper-Conference.pdf",
+     "type": "conference-paper"
+    },
+    {
+     "title": "Data-centric Artificial Intelligence: A Survey",
+     "year": 2025,
+     "cited": 850,
+     "doi": "10.1145/3711118",
+     "venue": "ACM Computing Surveys",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2303.10158",
+     "type": "article"
+    },
+    {
+     "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+     "year": 2025,
+     "cited": 774,
+     "doi": "10.48550/arxiv.2410.07095",
+     "venue": "International Conference on Learning Representations",
+     "is_oa": true,
+     "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7e3767db483c942b883eb4f8cfb74e31-Paper-Conference.pdf",
+     "type": "conference-paper"
+    },
+    {
+     "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+     "year": 2025,
+     "cited": 757,
+     "doi": "10.48550/arxiv.2504.08066",
+     "venue": "arXiv",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2504.08066",
+     "type": "preprint"
+    },
+    {
+     "title": "A Survey of Machine Unlearning",
+     "year": 2025,
+     "cited": 700,
+     "doi": "10.1145/3749987",
+     "venue": "ACM Transactions on Intelligent Systems and Technology",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2209.02299",
+     "type": "article"
+    },
+    {
+     "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+     "year": 2025,
+     "cited": 696,
+     "doi": "10.1109/icse55347.2025.00157",
+     "venue": "ACM/IEEE International Conference on Software Engineering: C",
+     "is_oa": true,
+     "oa_url": "https://arxiv.org/pdf/2403.17134",
+     "type": "conference-paper"
+    }
+   ],
+   "triage": {
+    "papers_last_full_year": 311604,
+    "minutes_per_paper": 20,
+    "hours_to_read_all": 103868.0,
+    "workdays_to_read_all": 12983.5,
+    "readable_per_year_at_3h_per_week": 468,
+    "share_you_can_read": 0.002,
+    "readable": false
+   }
+  }
+ },
+ "rising": {
+  "biogas": {
+   "zh": "沼氣",
+   "query": "biogas",
+   "newest_year": 2026,
+   "recent_window": [
+    2024,
+    2026
+   ],
+   "baseline_window": [
+    2019,
+    2023
+   ],
+   "rising": [
+    {
+     "topic": "Hybrid Renewable Energy Systems",
+     "recent_count": 500,
+     "recent_share": 0.0292,
+     "before_count": 471,
+     "before_share": 0.0192,
+     "share_change": 0.01,
+     "recent_per_year": 166.7,
+     "before_per_year": 94.2,
+     "rate_ratio": 1.77
+    },
+    {
+     "topic": "Bioeconomy and Sustainability Development",
+     "recent_count": 341,
+     "recent_share": 0.0199,
+     "before_count": 262,
+     "before_share": 0.0107,
+     "share_change": 0.0092,
+     "recent_per_year": 113.7,
+     "before_per_year": 52.4,
+     "rate_ratio": 2.17
+    },
+    {
+     "topic": "Catalysts for Methane Reforming",
+     "recent_count": 484,
+     "recent_share": 0.0283,
+     "before_count": 496,
+     "before_share": 0.0202,
+     "share_change": 0.0081,
+     "recent_per_year": 161.3,
+     "before_per_year": 99.2,
+     "rate_ratio": 1.63
+    },
+    {
+     "topic": "Municipal Solid Waste Management",
+     "recent_count": 416,
+     "recent_share": 0.0243,
+     "before_count": 441,
+     "before_share": 0.018,
+     "share_change": 0.0063,
+     "recent_per_year": 138.7,
+     "before_per_year": 88.2,
+     "rate_ratio": 1.57
+    },
+    {
+     "topic": "Thermochemical Biomass Conversion Processes",
+     "recent_count": 352,
+     "recent_share": 0.0206,
+     "before_count": 389,
+     "before_share": 0.0158,
+     "share_change": 0.0047,
+     "recent_per_year": 117.3,
+     "before_per_year": 77.8,
+     "rate_ratio": 1.51
+    },
+    {
+     "topic": "Wastewater Treatment and Reuse",
+     "recent_count": 241,
+     "recent_share": 0.0141,
+     "before_count": 252,
+     "before_share": 0.0103,
+     "share_change": 0.0038,
+     "recent_per_year": 80.3,
+     "before_per_year": 50.4,
+     "rate_ratio": 1.59
+    },
+    {
+     "topic": "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+     "recent_count": 196,
+     "recent_share": 0.0114,
+     "before_count": 223,
+     "before_share": 0.0091,
+     "share_change": 0.0024,
+     "recent_per_year": 65.3,
+     "before_per_year": 44.6,
+     "rate_ratio": 1.46
+    },
+    {
+     "topic": "Waste Management and Recycling",
+     "recent_count": 122,
+     "recent_share": 0.0071,
+     "before_count": 119,
+     "before_share": 0.0048,
+     "share_change": 0.0023,
+     "recent_per_year": 40.7,
+     "before_per_year": 23.8,
+     "rate_ratio": 1.71
+    }
+   ],
+   "falling": [
+    {
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "recent_count": 7697,
+     "recent_share": 0.4494,
+     "before_count": 12470,
+     "before_share": 0.5078,
+     "share_change": -0.0584,
+     "recent_per_year": 2565.7,
+     "before_per_year": 2494.0,
+     "rate_ratio": 1.03
+    },
+    {
+     "topic": "Advanced Combustion Engine Technologies",
+     "recent_count": 189,
+     "recent_share": 0.011,
+     "before_count": 388,
+     "before_share": 0.0158,
+     "share_change": -0.0048,
+     "recent_per_year": 63.0,
+     "before_per_year": 77.6,
+     "rate_ratio": 0.81
+    },
+    {
+     "topic": "Landfill Environmental Impact Studies",
+     "recent_count": 204,
+     "recent_share": 0.0119,
+     "before_count": 382,
+     "before_share": 0.0156,
+     "share_change": -0.0036,
+     "recent_per_year": 68.0,
+     "before_per_year": 76.4,
+     "rate_ratio": 0.89
+    },
+    {
+     "topic": "Bioenergy crop production and management",
+     "recent_count": 78,
+     "recent_share": 0.0046,
+     "before_count": 196,
+     "before_share": 0.008,
+     "share_change": -0.0034,
+     "recent_per_year": 26.0,
+     "before_per_year": 39.2,
+     "rate_ratio": 0.66
+    },
+    {
+     "topic": "Renewable energy and sustainable power systems",
+     "recent_count": 141,
+     "recent_share": 0.0082,
+     "before_count": 272,
+     "before_share": 0.0111,
+     "share_change": -0.0028,
+     "recent_per_year": 47.0,
+     "before_per_year": 54.4,
+     "rate_ratio": 0.86
+    },
+    {
+     "topic": "Combustion and flame dynamics",
+     "recent_count": 96,
+     "recent_share": 0.0056,
+     "before_count": 199,
+     "before_share": 0.0081,
+     "share_change": -0.0025,
+     "recent_per_year": 32.0,
+     "before_per_year": 39.8,
+     "rate_ratio": 0.8
+    },
+    {
+     "topic": "Advancements in Solid Oxide Fuel Cells",
+     "recent_count": 93,
+     "recent_share": 0.0054,
+     "before_count": 191,
+     "before_share": 0.0078,
+     "share_change": -0.0023,
+     "recent_per_year": 31.0,
+     "before_per_year": 38.2,
+     "rate_ratio": 0.81
+    },
+    {
+     "topic": "Odor and Emission Control Technologies",
+     "recent_count": 93,
+     "recent_share": 0.0054,
+     "before_count": 185,
+     "before_share": 0.0075,
+     "share_change": -0.0021,
+     "recent_per_year": 31.0,
+     "before_per_year": 37.0,
+     "rate_ratio": 0.84
+    }
+   ],
+   "caveat": "佔比上升不等於重要。新主題的基數小，成長率容易很大；而且 OpenAlex 的主題分類本身是模型做的，會有錯。兩個窗長度不同，所以要看 recent_per_year 與 before_per_year，不要直接比 count。最後一年的資料通常還沒收完整。"
+  },
+  "green_h2": {
+   "zh": "綠氫",
+   "query": "green hydrogen production",
+   "newest_year": 2026,
+   "recent_window": [
+    2024,
+    2026
+   ],
+   "baseline_window": [
+    2019,
+    2023
+   ],
+   "rising": [
+    {
+     "topic": "Electrocatalysts for Energy Conversion",
+     "recent_count": 3218,
+     "recent_share": 0.2017,
+     "before_count": 1103,
+     "before_share": 0.1519,
+     "share_change": 0.0498,
+     "recent_per_year": 1072.7,
+     "before_per_year": 220.6,
+     "rate_ratio": 4.86
+    },
+    {
+     "topic": "Hybrid Renewable Energy Systems",
+     "recent_count": 4793,
+     "recent_share": 0.3004,
+     "before_count": 1840,
+     "before_share": 0.2534,
+     "share_change": 0.047,
+     "recent_per_year": 1597.7,
+     "before_per_year": 368.0,
+     "rate_ratio": 4.34
+    },
+    {
+     "topic": "Fuel Cells and Related Materials",
+     "recent_count": 579,
+     "recent_share": 0.0363,
+     "before_count": 192,
+     "before_share": 0.0264,
+     "share_change": 0.0098,
+     "recent_per_year": 193.0,
+     "before_per_year": 38.4,
+     "rate_ratio": 5.03
+    },
+    {
+     "topic": "Integrated Energy Systems Optimization",
+     "recent_count": 195,
+     "recent_share": 0.0122,
+     "before_count": 55,
+     "before_share": 0.0076,
+     "share_change": 0.0046,
+     "recent_per_year": 65.0,
+     "before_per_year": 11.0,
+     "rate_ratio": 5.91
+    },
+    {
+     "topic": "Environmental Impact and Sustainability",
+     "recent_count": 105,
+     "recent_share": 0.0066,
+     "before_count": 23,
+     "before_share": 0.0032,
+     "share_change": 0.0034,
+     "recent_per_year": 35.0,
+     "before_per_year": 4.6,
+     "rate_ratio": 7.61
+    },
+    {
+     "topic": "Covalent Organic Framework Applications",
+     "recent_count": 74,
+     "recent_share": 0.0046,
+     "before_count": 13,
+     "before_share": 0.0018,
+     "share_change": 0.0028,
+     "recent_per_year": 24.7,
+     "before_per_year": 2.6,
+     "rate_ratio": 9.49
+    },
+    {
+     "topic": "Solar Radiation and Photovoltaics",
+     "recent_count": 31,
+     "recent_share": 0.0019,
+     "before_count": 0,
+     "before_share": 0.0,
+     "share_change": 0.0019,
+     "recent_per_year": 10.3,
+     "before_per_year": 0.0,
+     "rate_ratio": null
+    },
+    {
+     "topic": "Advanced DC-DC Converters",
+     "recent_count": 55,
+     "recent_share": 0.0034,
+     "before_count": 12,
+     "before_share": 0.0017,
+     "share_change": 0.0018,
+     "recent_per_year": 18.3,
+     "before_per_year": 2.4,
+     "rate_ratio": 7.64
+    }
+   ],
+   "falling": [
+    {
+     "topic": "Anaerobic Digestion and Biogas Production",
+     "recent_count": 173,
+     "recent_share": 0.0108,
+     "before_count": 179,
+     "before_share": 0.0247,
+     "share_change": -0.0138,
+     "recent_per_year": 57.7,
+     "before_per_year": 35.8,
+     "rate_ratio": 1.61
+    },
+    {
+     "topic": "Catalysts for Methane Reforming",
+     "recent_count": 335,
+     "recent_share": 0.021,
+     "before_count": 246,
+     "before_share": 0.0339,
+     "share_change": -0.0129,
+     "recent_per_year": 111.7,
+     "before_per_year": 49.2,
+     "rate_ratio": 2.27
+    },
+    {
+     "topic": "Catalysis for Biomass Conversion",
+     "recent_count": 186,
+     "recent_share": 0.0117,
+     "before_count": 134,
+     "before_share": 0.0185,
+     "share_change": -0.0068,
+     "recent_per_year": 62.0,
+     "before_per_year": 26.8,
+     "rate_ratio": 2.31
+    },
+    {
+     "topic": "Algal biology and biofuel production",
+     "recent_count": 91,
+     "recent_share": 0.0057,
+     "before_count": 88,
+     "before_share": 0.0121,
+     "share_change": -0.0064,
+     "recent_per_year": 30.3,
+     "before_per_year": 17.6,
+     "rate_ratio": 1.72
+    },
+    {
+     "topic": "Catalysis and Hydrodesulfurization Studies",
+     "recent_count": 65,
+     "recent_share": 0.0041,
+     "before_count": 64,
+     "before_share": 0.0088,
+     "share_change": -0.0047,
+     "recent_per_year": 21.7,
+     "before_per_year": 12.8,
+     "rate_ratio": 1.69
+    },
+    {
+     "topic": "Nanomaterials for catalytic reactions",
+     "recent_count": 63,
+     "recent_share": 0.0039,
+     "before_count": 54,
+     "before_share": 0.0074,
+     "share_change": -0.0035,
+     "recent_per_year": 21.0,
+     "before_per_year": 10.8,
+     "rate_ratio": 1.94
+    },
+    {
+     "topic": "Biodiesel Production and Applications",
+     "recent_count": 16,
+     "recent_share": 0.001,
+     "before_count": 32,
+     "before_share": 0.0044,
+     "share_change": -0.0034,
+     "recent_per_year": 5.3,
+     "before_per_year": 6.4,
+     "rate_ratio": 0.83
+    },
+    {
+     "topic": "Ionic liquids properties and applications",
+     "recent_count": 65,
+     "recent_share": 0.0041,
+     "before_count": 53,
+     "before_share": 0.0073,
+     "share_change": -0.0032,
+     "recent_per_year": 21.7,
+     "before_per_year": 10.6,
+     "rate_ratio": 2.04
+    }
+   ],
+   "caveat": "佔比上升不等於重要。新主題的基數小，成長率容易很大；而且 OpenAlex 的主題分類本身是模型做的，會有錯。兩個窗長度不同，所以要看 recent_per_year 與 before_per_year，不要直接比 count。最後一年的資料通常還沒收完整。"
+  }
+ },
+ "snowball": {
+  "ad_ml_seed": {
+   "zh": "沼氣 × 機器學習的一篇回顧",
+   "seed": {
+    "title": "Application of machine learning in anaerobic digestion: Perspectives and challenges",
+    "year": 2021,
+    "cited": 340,
+    "doi": "10.1016/j.biortech.2021.126433",
+    "venue": "Bioresource Technology",
+    "is_oa": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0960852421017752",
+    "type": "review"
+   },
+   "n_references": 110,
+   "n_citers": 340,
+   "backward": [
+    {
+     "title": "Support-Vector Networks",
+     "year": 1995,
+     "cited": 74258,
+     "doi": "10.1007/bf00994018",
+     "venue": "Machine Learning",
+     "is_oa": true,
+     "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf",
+     "type": "article"
+    },
+    {
+     "title": "A comprehensive survey on support vector machine classification: Applications, challenges and trends",
+     "year": 2020,
+     "cited": 2944,
+     "doi": "10.1016/j.neucom.2019.10.118",
+     "venue": "Neurocomputing",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/pii/S0925231220307153",
+     "type": "article"
+    },
+    {
+     "title": "Illuminating the “black box”: a randomization approach for understanding variable contributions in artificial neural networks",
+     "year": 2002,
+     "cited": 1483,
+     "doi": "10.1016/s0304-3800(02)00064-9",
+     "venue": "Ecological Modelling",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Machine Learning: An Algorithmic Perspective",
+     "year": 2014,
+     "cited": 939,
+     "doi": "10.1201/b17476",
+     "venue": "Chapman & Hall/CRC eBooks",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "book"
+    },
+    {
+     "title": "Swarm Intelligence",
+     "year": 2006,
+     "cited": 623,
+     "doi": "10.1007/0-387-27705-6_6",
+     "venue": "Kluwer Academic Publishers eBooks",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "book-chapter"
+    },
+    {
+     "title": "Anaerobic co-digestion: Current status and perspectives",
+     "year": 2021,
+     "cited": 549,
+     "doi": "10.1016/j.biortech.2021.125001",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0960852421003400",
+     "type": "review"
+    },
+    {
+     "title": "Using sensitivity analysis and visualization techniques to open black box data mining models",
+     "year": 2012,
+     "cited": 517,
+     "doi": "10.1016/j.ins.2012.10.039",
+     "venue": "Information Sciences",
+     "is_oa": true,
+     "oa_url": "https://hdl.handle.net/1822/23526",
+     "type": "article"
+    },
+    {
+     "title": "Predictive modeling of groundwater nitrate pollution using Random Forest and multisource variables related to intrinsic and specific vulnerability: A case study",
+     "year": 2014,
+     "cited": 506,
+     "doi": "10.1016/j.scitotenv.2014.01.001",
+     "venue": "The Science of The Total Environment",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article"
+    },
+    {
+     "title": "Review and application of Artificial Neural Networks models in reliability analysis of steel structures",
+     "year": 2014,
+     "cited": 443,
+     "doi": "10.1016/j.strusafe.2014.09.002",
+     "venue": "Structural Safety",
+     "is_oa": true,
+     "oa_url": "https://nottingham-repository.worktribe.com/file/985332/1/Review%20and%20application%20of%20Artificial%20Neural%20Networks%20models%20in%20reliability%20analysis%20of%20steel%20structures.pdf",
+     "type": "article"
+    },
+    {
+     "title": "Application of machine learning methods for the prediction of organic solid waste treatment and recycling processes: A review",
+     "year": 2020,
+     "cited": 435,
+     "doi": "10.1016/j.biortech.2020.124114",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    }
+   ],
+   "forward": [
+    {
+     "title": "Artificial intelligence and machine learning tools for high-performance microalgal wastewater treatment and algal biorefinery: A critical review",
+     "year": 2023,
+     "cited": 236,
+     "doi": "10.1016/j.scitotenv.2023.162797",
+     "venue": "The Science of The Total Environment",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Artificial intelligence and machine learning-based monitoring and design of biological wastewater treatment systems",
+     "year": 2022,
+     "cited": 215,
+     "doi": "10.1016/j.biortech.2022.128486",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Intelligent approaches for sustainable management and valorisation of food waste",
+     "year": 2023,
+     "cited": 189,
+     "doi": "10.1016/j.biortech.2023.128952",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.biortech.2023.128952",
+     "type": "review"
+    },
+    {
+     "title": "Review of explainable machine learning for anaerobic digestion",
+     "year": 2022,
+     "cited": 157,
+     "doi": "10.1016/j.biortech.2022.128468",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.biortech.2022.128468",
+     "type": "review"
+    },
+    {
+     "title": "Microbiome-functionality in anaerobic digesters: A critical review",
+     "year": 2023,
+     "cited": 144,
+     "doi": "10.1016/j.watres.2023.120891",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Applications of Artificial Intelligence in Anaerobic Co-Digestion: Recent Advances and Prospects",
+     "year": 2022,
+     "cited": 135,
+     "doi": "10.1016/j.biortech.2022.128501",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S096085242201834X",
+     "type": "review"
+    },
+    {
+     "title": "Artificial intelligence technologies in bioprocess: Opportunities and challenges",
+     "year": 2022,
+     "cited": 130,
+     "doi": "10.1016/j.biortech.2022.128451",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    },
+    {
+     "title": "Machine learning for sustainable organic waste treatment: a critical review",
+     "year": 2024,
+     "cited": 119,
+     "doi": "10.1038/s44296-024-00009-9",
+     "venue": "npj Materials Sustainability",
+     "is_oa": true,
+     "oa_url": "https://www.nature.com/articles/s44296-024-00009-9.pdf",
+     "type": "review"
+    },
+    {
+     "title": "Artificial intelligence and machine learning approaches in composting process: A review",
+     "year": 2023,
+     "cited": 116,
+     "doi": "10.1016/j.biortech.2022.128539",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.biortech.2022.128539",
+     "type": "review"
+    },
+    {
+     "title": "Biomass to Energy — an Analysis of Current Technologies, Prospects, and Challenges",
+     "year": 2022,
+     "cited": 106,
+     "doi": "10.1007/s12155-022-10500-7",
+     "venue": "BioEnergy Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review"
+    }
+   ],
+   "co_cited_core": [
+    {
+     "title": "Predicting the performance of anaerobic digestion using machine learning algorithms and genomic data",
+     "year": 2021,
+     "cited": 230,
+     "doi": "10.1016/j.watres.2021.117182",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 25
+    },
+    {
+     "title": "Prediction of anaerobic digestion performance and identification of critical operational parameters using machine learning algorithms",
+     "year": 2019,
+     "cited": 254,
+     "doi": "10.1016/j.biortech.2019.122495",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0960852419317250",
+     "type": "article",
+     "co_count": 24
+    },
+    {
+     "title": "Interpretable machine learning for predicting biomethane production in industrial-scale anaerobic co-digestion",
+     "year": 2019,
+     "cited": 244,
+     "doi": "10.1016/j.scitotenv.2019.134574",
+     "venue": "The Science of The Total Environment",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 18
+    },
+    {
+     "title": "Tree-Based Automated Machine Learning to Predict Biogas Production for Anaerobic Co-digestion of Organic Waste",
+     "year": 2021,
+     "cited": 123,
+     "doi": "10.1021/acssuschemeng.1c04612",
+     "venue": "ACS Sustainable Chemistry & Engineering",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1021/acssuschemeng.1c04612",
+     "type": "article",
+     "co_count": 18
+    },
+    {
+     "title": "Application of machine learning methods for the prediction of organic solid waste treatment and recycling processes: A review",
+     "year": 2020,
+     "cited": 435,
+     "doi": "10.1016/j.biortech.2020.124114",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "review",
+     "co_count": 16
+    },
+    {
+     "title": "Review of explainable machine learning for anaerobic digestion",
+     "year": 2022,
+     "cited": 157,
+     "doi": "10.1016/j.biortech.2022.128468",
+     "venue": "Bioresource Technology",
+     "is_oa": true,
+     "oa_url": "https://doi.org/10.1016/j.biortech.2022.128468",
+     "type": "review",
+     "co_count": 15
+    },
+    {
+     "title": "Prediction of biogas production in anaerobic co-digestion of organic wastes using deep learning models",
+     "year": 2021,
+     "cited": 144,
+     "doi": "10.1016/j.watres.2021.117697",
+     "venue": "Water Research",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 14
+    },
+    {
+     "title": "Performance prediction of ZVI-based anaerobic digestion reactor using machine learning algorithms",
+     "year": 2020,
+     "cited": 113,
+     "doi": "10.1016/j.wasman.2020.12.003",
+     "venue": "Waste Management",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 13
+    },
+    {
+     "title": "Machine learning powered software for accurate prediction of biogas production: A case study on industrial-scale Chinese production data",
+     "year": 2019,
+     "cited": 150,
+     "doi": "10.1016/j.jclepro.2019.01.031",
+     "venue": "Journal of Cleaner Production",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 12
+    },
+    {
+     "title": "Modeling and optimization of anaerobic codigestion of potato waste and aquatic weed by response surface methodology and artificial neural network coupled geneti",
+     "year": 2016,
+     "cited": 204,
+     "doi": "10.1016/j.biortech.2016.04.068",
+     "venue": "Bioresource Technology",
+     "is_oa": false,
+     "oa_url": null,
+     "type": "article",
+     "co_count": 11
+    }
+   ],
+   "note": "共被引核心＝引用種子論文的那些文章，還一起引用了哪些文獻。出現次數越多，越可能是這個子領域的必讀。"
+  }
+ },
+ "compare": [
+  {
+   "key": "ml",
+   "zh": "機器學習（整個領域）",
+   "total": 1569740,
+   "per_year": 311604,
+   "hours": 103868.0,
+   "readable": false,
+   "share": 0.002,
+   "oa_share": 0.583
+  },
+  {
+   "key": "renewable",
+   "zh": "再生能源（整個領域）",
+   "total": 571450,
+   "per_year": 71116,
+   "hours": 23705.3,
+   "readable": false,
+   "share": 0.007,
+   "oa_share": 0.508
+  },
+  {
+   "key": "ad_ml",
+   "zh": "沼氣廠 × 機器學習",
+   "total": 531,
+   "per_year": 138,
+   "hours": 46.0,
+   "readable": true,
+   "share": 3.391,
+   "oa_share": 0.539
+  },
+  {
+   "key": "cw_nh4",
+   "zh": "人工濕地 × 氨氮",
+   "total": 1092,
+   "per_year": 61,
+   "hours": 20.3,
+   "readable": true,
+   "share": 7.672,
+   "oa_share": 0.314
+  },
+  {
+   "key": "rhoto",
+   "zh": "紅酵母",
+   "total": 381,
+   "per_year": 58,
+   "hours": 19.3,
+   "readable": true,
+   "share": 8.069,
+   "oa_share": 0.698
+  }
+ ]
+}
