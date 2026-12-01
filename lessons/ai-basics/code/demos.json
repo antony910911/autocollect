@@ -1,0 +1,154 @@
+{
+ "seed": 20261201,
+ "note": "全部是模擬資料。模擬的形狀刻意做得像沼氣廠時序與批次試驗，結論才搬得過去。",
+ "extrapolation": {
+  "rows": [
+   {
+    "degree": 1,
+    "train_rmse": 0.659,
+    "inrange_rmse": 0.566,
+    "extrap_rmse": 2.784
+   },
+   {
+    "degree": 2,
+    "train_rmse": 0.39,
+    "inrange_rmse": 0.201,
+    "extrap_rmse": 3.285
+   },
+   {
+    "degree": 3,
+    "train_rmse": 0.354,
+    "inrange_rmse": 0.112,
+    "extrap_rmse": 5.128
+   },
+   {
+    "degree": 9,
+    "train_rmse": 0.305,
+    "inrange_rmse": 1.505,
+    "extrap_rmse": 32487.354
+   },
+   {
+    "degree": 15,
+    "train_rmse": 0.288,
+    "inrange_rmse": 28.335,
+    "extrap_rmse": 436435517.08
+   }
+  ],
+  "n_train": 60,
+  "train_range": [
+   0,
+   6
+  ],
+  "extrap_range": [
+   6,
+   10
+  ],
+  "truth": "v = 8·x / (2 + x)（飽和曲線）",
+  "noise_sd": 0.35,
+  "best_inrange_degree": 3,
+  "best_inrange_ratio": 45.8,
+  "worst_extrap_degree": 15,
+  "worst_extrap_rmse": 436435517.08,
+  "comment": "訓練誤差一路隨次數下降（0.659 → 0.288），但那不代表模型更好。範圍內最準的是 3 次（RMSE 0.112），而它一離開訓練範圍，誤差就變成 5.128——同一個模型差 46 倍。15 次則整個爆掉（外推 RMSE 4.36e+08）。"
+ },
+ "leakage": {
+  "n": 600,
+  "lags": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "r2_random_kfold": 0.867,
+  "r2_time_split": 0.733,
+  "r2_shuffled_control": 0.008,
+  "inflation": 0.134,
+  "comment": "同一份資料、同一個模型，隨機 K 折的 R² 是 0.867，依時間切分只有 0.733——差 0.134。"
+ },
+ "imbalance": {
+  "n": 2000,
+  "anomaly_rate": 0.02,
+  "n_anomaly": 30,
+  "trivial": {
+   "accuracy": 0.985,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "balanced_accuracy": 0.5,
+   "tp": 0,
+   "fp": 0,
+   "fn": 30,
+   "tn": 1970
+  },
+  "threshold_model": {
+   "accuracy": 0.976,
+   "precision": 0.275,
+   "recall": 0.367,
+   "f1": 0.314,
+   "balanced_accuracy": 0.676,
+   "tp": 11,
+   "fp": 29,
+   "fn": 19,
+   "tn": 1941
+  },
+  "threshold": 2.149,
+  "comment": "「全部猜正常」的準確率是 98.50%，但它抓到的異常是 0 個（召回率 0）。真的有在學的模型準確率 97.60%——看起來更差，卻抓到了 11 個異常。"
+ },
+ "sample_size": {
+  "rows": [
+   {
+    "n": 20,
+    "mean": 0.634,
+    "sd": 0.095,
+    "p5": 0.443,
+    "p95": 0.73
+   },
+   {
+    "n": 40,
+    "mean": 0.706,
+    "sd": 0.033,
+    "p5": 0.643,
+    "p95": 0.748
+   },
+   {
+    "n": 80,
+    "mean": 0.73,
+    "sd": 0.016,
+    "p5": 0.701,
+    "p95": 0.754
+   },
+   {
+    "n": 160,
+    "mean": 0.745,
+    "sd": 0.011,
+    "p5": 0.722,
+    "p95": 0.758
+   },
+   {
+    "n": 320,
+    "mean": 0.748,
+    "sd": 0.012,
+    "p5": 0.731,
+    "p95": 0.764
+   },
+   {
+    "n": 640,
+    "mean": 0.751,
+    "sd": 0.008,
+    "p5": 0.741,
+    "p95": 0.766
+   },
+   {
+    "n": 1280,
+    "mean": 0.752,
+    "sd": 0.009,
+    "p5": 0.738,
+    "p95": 0.767
+   }
+  ],
+  "reps": 40,
+  "n_features": 5,
+  "n_informative": 3,
+  "comment": "n=20 時，測試 R² 的 5–95% 區間是 0.443–0.73；n=1280 時收斂到 0.738–0.767。小樣本時，分數本身就是隨機的。"
+ }
+}

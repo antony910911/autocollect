@@ -1,0 +1,23 @@
+# 放進 Folio「Claude圖解教材」筆記本（依名稱尋找，不另外建新筆記本）。
+# 兩個分區，章號各自從 1 開始，共用同一份 figures/ 與 code/：
+#   [0-9][0-9]-*.md  AI 是什麼（7 章）
+#   b0[1-9]-*.md     拿來做什麼（6 章）
+notebook:
+  id: nb_autocollect_ammonia   # 「Claude圖解教材」的實際 id
+  name: Claude圖解教材
+  find_by_name: true
+sections:
+  - id: sc_autocollect_ai_basics
+    name: AI 是什麼：定義、類型與限制
+    color: "#7b4bb3"
+    order: 11
+    page_prefix: aib
+    intro: README.md
+    glob: "0[1-9]-*.md"
+  - id: sc_autocollect_ai_use
+    name: AI 拿來做什麼：你的題目 × 哪一種 AI
+    color: "#1b8a8f"
+    order: 12
+    page_prefix: aibu
+    intro: b00-README.md
+    glob: "b0[1-9]-*.md"
