@@ -1,0 +1,1264 @@
+{
+ "week": "2026-W51",
+ "date_range": "2026-11-30 ～ 2026-12-14（論文回溯 60 天）",
+ "status": [
+  {
+   "source": "Google News [zh-TW] 法尼烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 金合歡烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 角鯊烷 甘蔗",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 生物基 角鯊烷",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 合成生物 萜烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 倍半萜 發酵",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-TW] 合成生物學 化妝品 原料",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "source": "Google News [zh-CN] 法尼烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-CN] 金合欢烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-CN] 角鲨烷 生物发酵",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [zh-CN] 合成生物 萜类",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "source": "Google News [zh-CN] 法呢烯",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] farnesene",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] \"beta-farnesene\"",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] \"alpha-farnesene\"",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] farnesane",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] squalane sugarcane OR \"biobased squalane\" OR \"bio-squalane\"",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "source": "Google News [en] \"liquid farnesene rubber\" OR \"farnesene rubber\"",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] sesquiterpene fermentation",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] \"synthetic biology\" terpene ingredient",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] Amyris farnesene OR squalane",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] \"aphid alarm pheromone\"",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] site:cosmeticsdesign.com squalane OR farnesene OR terpene",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] site:synbiobeta.com terpene OR farnesene OR fermentation",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "source": "Google News [en] site:biofuelsdigest.com farnesene OR farnesane OR terpene",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [en] site:labiotech.eu terpene OR squalane OR biomanufacturing",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [ja] ファルネセン",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "Google News [ja] スクワラン 発酵",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "論文 farnesene",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 beta-farnesene production",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 alpha-farnesene biosynthesis",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 farnesene synthase",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 farnesene Yarrowia lipolytica",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "source": "論文 farnesene Saccharomyces cerevisiae",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 farnesene Escherichia coli",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 farnesene methanol OR CO2 OR cyanobacteria",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 farnesane jet fuel",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "source": "論文 squalane farnesene hydrogenation",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "論文 farnesene polymer rubber",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "source": "論文 E-beta-farnesene aphid",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "source": "論文 alpha-farnesene apple superficial scald",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "source": "論文 sesquiterpene metabolic engineering yeast",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "source": "論文 mevalonate pathway farnesyl pyrophosphate engineering",
+   "ok": true,
+   "count": 25
+  }
+ ],
+ "stats": {
+  "total": 38,
+  "by_kind": {
+   "news": 13,
+   "paper": 25
+  },
+  "by_lang": {
+   "zh-CN": 8,
+   "zh-TW": 3,
+   "en": 27
+  },
+  "top_queries": [
+   [
+    "合成生物 萜类",
+    8
+   ],
+   [
+    "alpha-farnesene biosynthesis",
+    6
+   ],
+   [
+    "farnesene synthase",
+    6
+   ],
+   [
+    "mevalonate pathway farnesyl pyrophosphate engineering",
+    5
+   ],
+   [
+    "farnesene Escherichia coli",
+    4
+   ],
+   [
+    "合成生物學 化妝品 原料",
+    3
+   ],
+   [
+    "farnesene",
+    3
+   ],
+   [
+    "beta-farnesene production",
+    3
+   ],
+   [
+    "farnesene methanol OR CO2 OR cyanobacteria",
+    3
+   ],
+   [
+    "sesquiterpene metabolic engineering yeast",
+    3
+   ],
+   [
+    "farnesene polymer rubber",
+    3
+   ],
+   [
+    "farnesene Saccharomyces cerevisiae",
+    3
+   ],
+   [
+    "farnesane jet fuel",
+    2
+   ],
+   [
+    "squalane sugarcane OR \"biobased squalane\" OR \"bio-squalane\"",
+    1
+   ],
+   [
+    "site:synbiobeta.com terpene OR farnesene OR fermentation",
+    1
+   ]
+  ],
+  "paper_countries": [
+   [
+    "CN",
+    10
+   ],
+   [
+    "US",
+    7
+   ],
+   [
+    "IN",
+    2
+   ],
+   [
+    "PL",
+    2
+   ],
+   [
+    "NO",
+    1
+   ],
+   [
+    "DK",
+    1
+   ],
+   [
+    "DE",
+    1
+   ],
+   [
+    "AO",
+    1
+   ],
+   [
+    "PT",
+    1
+   ],
+   [
+    "ES",
+    1
+   ],
+   [
+    "BR",
+    1
+   ],
+   [
+    "BE",
+    1
+   ]
+  ],
+  "paper_institutions": [
+   [
+    "Chinese Academy of Sciences",
+    3
+   ],
+   [
+    "University of Tennessee at Knoxville",
+    2
+   ],
+   [
+    "Fujian Academy of Agricultural Sciences",
+    1
+   ],
+   [
+    "Fujian Agriculture and Forestry University",
+    1
+   ],
+   [
+    "Pennsylvania State University",
+    1
+   ],
+   [
+    "University of Illinois Urbana-Champaign",
+    1
+   ],
+   [
+    "Norwegian University of Science and Technology",
+    1
+   ],
+   [
+    "Aarhus University",
+    1
+   ],
+   [
+    "Bielefeld University",
+    1
+   ],
+   [
+    "Tianjin Institute of Industrial Biotechnology",
+    1
+   ],
+   [
+    "Qingdao Institute of Bioenergy and Bioprocess Technology",
+    1
+   ],
+   [
+    "Indian Institute of Technology Bombay",
+    1
+   ]
+  ],
+  "top_media": [
+   [
+    "生物通",
+    7
+   ],
+   [
+    "IndexBox",
+    1
+   ],
+   [
+    "FASHION Magazine",
+    1
+   ],
+   [
+    "人民网",
+    1
+   ],
+   [
+    "SynBioBeta",
+    1
+   ],
+   [
+    "ThePaper.cn",
+    1
+   ],
+   [
+    "Yahoo股市",
+    1
+   ]
+  ]
+ },
+ "items": [
+  {
+   "kind": "news",
+   "title": "海洋来源生物活性产物与口腔微生物组管理：从小分子、酶到抗菌肽的抗毒力与生物膜调节活性剂",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LcXVybWVVTjlPellXbWdIYVJ5SlZOQVRFQ0l2dXhuMnNSLXZsOUEyMlh0UzVEVTdudmZrQ3JDb2wtNUg3bDlqVkNBZjl3aU1rbTAyZW5yeXFtSzQ3aHhqVkZRUnFmcy0ySXVvcFV3?oc=5",
+   "source": "生物通",
+   "published": "2026-12-13",
+   "lang": "zh-CN",
+   "summary": "海洋来源生物活性产物与口腔微生物组管理：从小分子、酶到抗菌肽的抗毒力与生物膜调节活性剂 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S1"
+  },
+  {
+   "kind": "news",
+   "title": "薇甘菊食草诱导化学防御的多组学时序重编程机制",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GSVQ5dlBwckFvTGRMdkg1LS1yaHdXTkh5UEV3UWJVcDFIcWlCTmMwTF9aa3NsSnNoSFEtS2JGSDdhc0taYXJfR2RrU1BQZnNFUXUzUnRJWHBadjJJc1lURGk4VnZPWVc4MGx5RjdB?oc=5",
+   "source": "生物通",
+   "published": "2026-12-13",
+   "lang": "zh-CN",
+   "summary": "薇甘菊食草诱导化学防御的多组学时序重编程机制 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S2"
+  },
+  {
+   "kind": "news",
+   "title": "基于新型可溶性调控保护基的替加尼罗尔替酸酯类似物多样性合成及抗肿瘤与HIV潜伏逆转活性优化",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UMzZMWUZUbkhWeE1FT3FyRXU5dWRZNnBudzduSGlxWHVBXy1jSWtvdTVCZTdmZDVoeWo2VlctdC15TnFVMTc1UjFpLXFsVWlCMHc2Sld4b0ZXcjJ6RnJYeHdRdTZ3aWlHa2REdnd3?oc=5",
+   "source": "生物通",
+   "published": "2026-12-13",
+   "lang": "zh-CN",
+   "summary": "基于新型可溶性调控保护基的替加尼罗尔替酸酯类似物多样性合成及抗肿瘤与HIV潜伏逆转活性优化 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S3"
+  },
+  {
+   "kind": "news",
+   "title": "實驗室乳化設備市場2035年預測：生物製劑與奈米材料研發需求帶動成長",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUxLNUctNm9QYVlDdmxVelJPV2RCc2RlZzhHc2cxV1I1aDZyNE9KdEl6bnJXR2c4LUpCRVh0WV9WaG9wU1VsTUZGeFZJVHREZV9sQ3VWSGQ5dDA1M2xZb0MzeUw0QXJmS0trcm5MSEx4MHJ5MWVuZ2lObG5NQWx5SnNxQ3hYNldkY2ozclFrTjcwVU4wN0RnaV9RUXo5bHBLNjZtem8tcng5UDJ0RG9rdDNzQU9QZFl0Y1BfcV9QRm5QN2dRcldtT1JscEk?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-12",
+   "lang": "zh-TW",
+   "summary": "實驗室乳化設備市場2035年預測：生物製劑與奈米材料研發需求帶動成長 IndexBox",
+   "meta": {},
+   "queries": [
+    "合成生物學 化妝品 原料"
+   ],
+   "sid": "S4"
+  },
+  {
+   "kind": "news",
+   "title": "香根草倍半萜香气合成基因组的解析及其合成生物学平台构建",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KYmN5bDdzTnFlMnJLLW1QNE9yNTJKeV9mVkNEcVNMTW5GbjhkWUlUX0Ryb1d1YmxUOVhlTXhTRDJOS2FkVTQyQVdGOU1KTG1kaXZDaDRvbzJDcHJabEN3RTIwS0pkQ18tR21FNnB3?oc=5",
+   "source": "生物通",
+   "published": "2026-12-12",
+   "lang": "zh-CN",
+   "summary": "香根草倍半萜香气合成基因组的解析及其合成生物学平台构建 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S5"
+  },
+  {
+   "kind": "news",
+   "title": "Ilex asprella中OSC与CYP716A旁系同源基因的调控与功能分化驱动熊果烷型三萜偏向积累",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xV2l1NEhvQy1BN0Q2NVZRdmRyR3ZYWW5fM2tIb2ZrOHhoRmlCMl9wQUliY2x2SllWUVc5a0FPN1pZcGFPaXpuNFdlWWVISXVTSFlacUczdmZwRmY5cDQ0QkotZkFOaU5lbHF0RWRR?oc=5",
+   "source": "生物通",
+   "published": "2026-12-12",
+   "lang": "zh-CN",
+   "summary": "Ilex asprella中OSC与CYP716A旁系同源基因的调控与功能分化驱动熊果烷型三萜偏向积累 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S6"
+  },
+  {
+   "kind": "news",
+   "title": "NARS Afterglow Lip Gelée has arrived + More Beauty News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObThYdFRZZjE0S0x5LUcta1IxQk5pd0E5bEUzeElZQ0h0OWhYdV95aWItS2RaWkZvemlzSGlxeTNoSzItT1NSWmNkaGZMRGt1b3pJMmNTOWt1QmtPa2wxcUE0T1J3VlJfaWdTNEdzT3lXN1d1NEJ4ck9JdW51UVNiNkpWZTZZZUE3?oc=5",
+   "source": "FASHION Magazine",
+   "published": "2026-12-12",
+   "lang": "en",
+   "summary": "NARS Afterglow Lip Gelée has arrived + More Beauty News FASHION Magazine",
+   "meta": {},
+   "queries": [
+    "squalane sugarcane OR \"biobased squalane\" OR \"bio-squalane\""
+   ],
+   "sid": "S7"
+  },
+  {
+   "kind": "news",
+   "title": "國家生物制造產業創新中心在深圳全面啟動運營",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Wnd6MmR0YlRwV1ZuNXYwQ2FOTlJKMlp6cG15RlgxWWwxTGFaMjg1RHJYQk5jSExwd25YVTFQcUNFdlkzM0xPS0FLZ2hMTGlqVmZ2c1pLa05tU0tycnB0TUFTLWhreHNZNWJlYWV1Q0I?oc=5",
+   "source": "人民网",
+   "published": "2026-12-11",
+   "lang": "zh-TW",
+   "summary": "國家生物制造產業創新中心在深圳全面啟動運營 人民网",
+   "meta": {},
+   "queries": [
+    "合成生物學 化妝品 原料"
+   ],
+   "sid": "S8"
+  },
+  {
+   "kind": "news",
+   "title": "综述：基于系统生物学的植物疗法在亚洲女性复发性尿路感染中的应用：整合多组学与网络药理学",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueFBVWVZRYUpWZ21ESFpraGRydzFURnpacTVUU0FYaVRvai1obUxBd2lQNi1ZMDltUFVGb2FwZThpS0RGNW4xLWsxVTlhU0lreEcwSzFoc2s0WVAxLS1jWVhfZFhqQzdaMFRoRmFB?oc=5",
+   "source": "生物通",
+   "published": "2026-12-11",
+   "lang": "zh-CN",
+   "summary": "综述：基于系统生物学的植物疗法在亚洲女性复发性尿路感染中的应用：整合多组学与网络药理学 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S9"
+  },
+  {
+   "kind": "news",
+   "title": "Next-Gen BioLeaders, Class of 2026, Seven Months Later: $7.5M Raised, 19 LOIs and a YC Company",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREhZUHdfRy1vckFrd2VzNTJWYzZDYURGVXE0TzBKMkJybFRLQ2ItRU5TZjNQcnVjeHdjWWlaUmVXODE5dmJXVTRROXlfQlByUXZIandlOE5wZXZ5aklfTkNNNlp1dUh0WVJPb0E5cThBUWo1MG96eXdEMEFmazVKZ2thNlEtRVVjR2RISWhmUlI3OUVmNjBiakc2SV9ZbnR2Vi1BdkpYaTNkemtKLXBiYzdnbW5VdEtYVzlINF93?oc=5",
+   "source": "SynBioBeta",
+   "published": "2026-12-10",
+   "lang": "en",
+   "summary": "Next-Gen BioLeaders, Class of 2026, Seven Months Later: $7.5M Raised, 19 LOIs and a YC Company SynBioBeta",
+   "meta": {},
+   "queries": [
+    "site:synbiobeta.com terpene OR farnesene OR fermentation"
+   ],
+   "sid": "S10"
+  },
+  {
+   "kind": "news",
+   "title": "两金一银！浙大学子国际大赛再创佳绩",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04aG5FWFhPOFZrZG4tdkJzeURkNld2ODZjQnFoc21lQWtKdzE0ZU1ZLXFSZjhtemlTQnMyRUUyLUs1YmVITndtaEYyX2pfeGd2d0wzajdoQ1ZScy01bmlzag?oc=5",
+   "source": "ThePaper.cn",
+   "published": "2026-12-09",
+   "lang": "zh-CN",
+   "summary": "两金一银！浙大学子国际大赛再创佳绩 ThePaper.cn",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S11"
+  },
+  {
+   "kind": "news",
+   "title": "番木瓜（ Carica papaya ）花：植物化学组成、生物合成途径、代谢调控及其在食品、健康与商业应用中的研究进展",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNHJOdnU4bm03UWNQNVhSM1Y4LThjMzE2M1NXak01d1ozSGpDUnpQeWpoQ2tpNnZPYkFJRFZHN3BXVFBJRHRNNGJvREEtU1oybjAtRUFReHdfYWVZQml0Ym1hSDEtTDhOdVlaWjN3?oc=5",
+   "source": "生物通",
+   "published": "2026-12-08",
+   "lang": "zh-CN",
+   "summary": "番木瓜（ Carica papaya ）花：植物化学组成、生物合成途径、代谢调控及其在食品、健康与商业应用中的研究进展 生物通",
+   "meta": {},
+   "queries": [
+    "合成生物 萜类"
+   ],
+   "sid": "S12"
+  },
+  {
+   "kind": "news",
+   "title": "上海協和國際學子亮相合成生物學盛會，與校友賽場重逢",
+   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNUGtXejgtRUhOd0hnT2xhMHg3TEVxVmlYcUk5cDN5eVNuaTkxZmdsQWtndWNieEJRSFdiTDIyRXVEX28zVk9fZ21uS1RnQzVNZG9EekQ5YlVjQ1N4bFlELUZ5UzlhbzRTM2RTdzZkdDBMdmQxMC1PdjlhV2NwMWRGM19tZEZBUl9ZbFRNa3RNUS1DdmM2ZE9KOXdic3RhNUlqd01yM1Z1NmlCaFNQNHVZZnF4UjRtQVNGRHNBVkx3dVBmdExqODJvQVU1Q1RHN1ZZOGRKUldIZnJQbVZjbnFxZ25CMFZEeDZqQ1hZWFdwTkhMdWhVSElBczBUSUxXRWZZRzdlUXNacjlPSEJLTnVjTDlLYXE1MmNNc1pLTDQyZDgzQXE1X3NEZWxDZmFPbWd5SVBiZ0VIWUZaN1VkcFI3X2had1VsQVZTcVRQdnRsS2RMb2VLTDA0NUJiTmV5RTdweU5CNmM4RTM5UDJ2ZjJJNWpuQThfYnJ3Um9CSQ?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-01",
+   "lang": "zh-TW",
+   "summary": "上海協和國際學子亮相合成生物學盛會，與校友賽場重逢 Yahoo股市",
+   "meta": {},
+   "queries": [
+    "合成生物學 化妝品 原料"
+   ],
+   "sid": "S13"
+  },
+  {
+   "kind": "paper",
+   "title": "Orthogonal esterase-mediated uncaging enables genetically controlled intracellular release of C 5 isoprenoid precursors",
+   "url": "https://doi.org/10.1039/d6cb00251j",
+   "source": "RSC Chemical Biology",
+   "published": "2027-01-01",
+   "lang": "en",
+   "summary": "Isopentenyl pyrophosphate (IPP) and dimethylallyl pyrophosphate (DMAPP) are the universal five-carbon (C5) precursors of isoprenoid biosynthesis and are produced by the mevalonate (MVA) pathway in mammalian cells. Their charged pyrophosphates make them cell-impermeant and existing ester-masked analogs rely on endogenous esterases for intracellular release. Here, we developed 1-methylcyclopropyl (CM)-masked IPP and DMAPP analogs that place intracellular C5 precursor release under the control of an orthogonal esterase. The CM-masked analogs were efficiently uncaged by porcine liver esterase (PLE) and Bacillus subtilis esterase (BS2) in cell-free assays but remained largely resistant to hydroly…",
+   "meta": {
+    "institutions": [
+     "University of Tennessee at Knoxville"
+    ],
+    "countries": [
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7241675689"
+   },
+   "rank": 4,
+   "queries": [
+    "mevalonate pathway farnesyl pyrophosphate engineering"
+   ],
+   "sid": "S14"
+  },
+  {
+   "kind": "paper",
+   "title": "Characterization of Volatile Compounds from Tea Plants (Camellia sinensis) and the Effect of Identified Compounds on Tea Green Leafhopper (Empoasca onukii) Behavior",
+   "url": "https://doi.org/10.3390/foods15244491",
+   "source": "Foods",
+   "published": "2026-12-11",
+   "lang": "en",
+   "summary": "Tea green leafhopper (Empoasca onukii) is a major pest of tea plants (Camellia sinensis), significantly affecting yield and quality. This study investigated the relationship between volatile organic compounds (VOCs) and resistance to E. onukii by profiling selected tea cultivars. Among 292 detected compounds, 21 differential VOCs were identified using orthogonal partial least squares-discriminant analysis (p 1.0). Susceptible cultivars exhibited higher levels of attractant-related terpenoids, including α-farnesene and β-cyclocitral. Conversely, resistant cultivars showed higher contents of benzyl alcohol and benzyl salicylate, particularly in Zhenghedabai, Fengyuanchun, and Xiapuchunbolu, an…",
+   "meta": {
+    "institutions": [
+     "Fujian Academy of Agricultural Sciences",
+     "Fujian Agriculture and Forestry University"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7250331563"
+   },
+   "rank": 1,
+   "queries": [
+    "farnesene",
+    "alpha-farnesene biosynthesis"
+   ],
+   "sid": "S15"
+  },
+  {
+   "kind": "paper",
+   "title": "Exposure to (Z)-3-hexenol primes Nicotiana benthamiana plants for stronger defense while maintaining reproductive performance",
+   "url": "https://doi.org/10.1093/jxb/erag625",
+   "source": "Journal of Experimental Botany",
+   "published": "2026-12-11",
+   "lang": "en",
+   "summary": "Plants exposed to volatile signals from herbivore-infested neighbors can activate stronger defenses against subsequent herbivore attack, a phenomenon called defense priming. However, the specific volatile components responsible for defense priming remain unclear. Using Nicotiana benthamiana as a model plant, we examined the role of green leaf volatiles (GLVs) by silencing GLV biosynthesis in emitter plants through virus-induced gene silencing. Manduca sexta-damaged emitter plants produced a complex blend of herbivore-induced plant volatiles (HIPVs) containing GLVs, monoterpenes, sesquiterpenes, aldoximes, and indole. Exposure to the full HIPV blend primed receiver plants for enhanced terpene…",
+   "meta": {
+    "institutions": [
+     "Pennsylvania State University",
+     "University of Illinois Urbana-Champaign"
+    ],
+    "countries": [
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7139065105"
+   },
+   "rank": 20,
+   "queries": [
+    "farnesene synthase",
+    "farnesene Escherichia coli"
+   ],
+   "sid": "S16"
+  },
+  {
+   "kind": "paper",
+   "title": "Engineering natural methylotrophs for chemical bioproduction",
+   "url": "https://doi.org/10.1016/j.copbio.2026.103599",
+   "source": "Current Opinion in Biotechnology",
+   "published": "2026-12-10",
+   "lang": "en",
+   "summary": "A diverse group of microorganisms natively grow using one-carbon (C1) substrates without carbon-carbon bonds, such as methanol. Aerobic and anaerobic natural methylotrophs can use methanol as the sole carbon and energy source very efficiently for biomass formation. Methanol is a sought-after non-food feedstock for biotechnology processes, and 'green' methanol has recently become available via CO2 hydrogenation. Methanol-based production of valuable compounds was enabled by metabolic engineering through extension of existing biosynthesis routes and by embedding heterologous biosynthetic pathways. Limited genetic amenability in some methylotrophs has recently been overcome, as a palette of gen…",
+   "meta": {
+    "institutions": [
+     "Norwegian University of Science and Technology",
+     "Aarhus University",
+     "Bielefeld University",
+     "Chinese Academy of Sciences",
+     "Tianjin Institute of Industrial Biotechnology"
+    ],
+    "countries": [
+     "NO",
+     "DK",
+     "DE",
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7238933732"
+   },
+   "rank": 5,
+   "queries": [
+    "beta-farnesene production",
+    "farnesene synthase",
+    "farnesene methanol OR CO2 OR cyanobacteria",
+    "sesquiterpene metabolic engineering yeast"
+   ],
+   "sid": "S17"
+  },
+  {
+   "kind": "paper",
+   "title": "Integrated metabolic engineering of Yarrowia lipolytica for de novo production of neoxanthin",
+   "url": "https://doi.org/10.1128/aem.01833-26",
+   "source": "Applied and Environmental Microbiology",
+   "published": "2026-12-10",
+   "lang": "en",
+   "summary": "Neoxanthin is a valuable antioxidant and anti-inflammatory xanthophyll, yet its heterologous production in microbes has been hindered by low titers and limited scalability. Here, we report a multi-level strategy for de novo neoxanthin biosynthesis in the oleaginous yeast Yarrowia lipolytica. First, to overcome the identified substrate-enzyme separation, we targeted a β-carotene hydroxylase and zeaxanthin epoxidase fusion to the endoplasmic reticulum. This strategy, combined with fed-batch fermentation, enhanced substrate channeling and enabled the successful biosynthesis of neoxanthin in a 3 L bioreactor, achieving a titer of 8.92 mg/L. Second, shake-flask screening revealed that supplementa…",
+   "meta": {
+    "institutions": [
+     "Chinese Academy of Sciences",
+     "Qingdao Institute of Bioenergy and Bioprocess Technology"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7250265270"
+   },
+   "rank": 10,
+   "queries": [
+    "mevalonate pathway farnesyl pyrophosphate engineering"
+   ],
+   "sid": "S18"
+  },
+  {
+   "kind": "paper",
+   "title": "Sustainability Assessment of Mannitol Production from Cyanobacteria for Circular Bio-economy",
+   "url": "https://doi.org/10.1021/acssuschemeng.6c09577",
+   "source": "ACS Sustainable Chemistry & Engineering",
+   "published": "2026-12-07",
+   "lang": "en",
+   "summary": "The study performed a techno-economic assessment (TEA) and a cradle-to-gate life cycle assessment (LCA) for a process producing 150 tonnes/year of mannitol from cyanobacteria in India. A combination of experimental literature data for cyanobacterial cultivation and mannitol production and process simulations for downstream purification and separation was used to generate process data for LCA and TEA. The results showed that the product cost was INR 1,989/kg ($23.18/kg), and the cultivation stage accounted for 64% of the total product cost. The global warming potential (GWP) was 53.75 kg CO2-eq/kg after accounting for carbon credits, and the concentration of the mannitol−water through evapora…",
+   "meta": {
+    "institutions": [
+     "Indian Institute of Technology Bombay"
+    ],
+    "countries": [
+     "IN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7247811112"
+   },
+   "rank": 1,
+   "queries": [
+    "farnesene methanol OR CO2 OR cyanobacteria"
+   ],
+   "sid": "S19"
+  },
+  {
+   "kind": "paper",
+   "title": "Natural Products from Cochlospermum angolense Welw. ex Oliv.: Structural Characterization and DPPH RadicalScavenging Activity of Isolated Compounds",
+   "url": "https://doi.org/10.3390/molecules31234497",
+   "source": "Molecules",
+   "published": "2026-12-07",
+   "lang": "en",
+   "summary": "Cochlospermum angolense Welw. ex Oliv. is used in Angolan traditional medicine for liver disorders, malaria and gastrointestinal complaints. This study characterized compounds from the leaves, stem bark and roots and assessed their DPPH radical-scavenging activity. Chromatographic fractionation of hexane and acetone extracts yielded eleven compounds. We assigned their structures using spectroscopic and chromatographic data and compared the results with published spectra. The compounds were (6E)-β-farnesene, squalene, glutinol, glycerol triacetate, 4-hydroxy-2-methylphenol, 4-hydroxy-2-methylphenol diacetate, alphitolic acid, 2,3-diacetate, dehydrovomifoliol, pinoresinol and pinoresinol diace…",
+   "meta": {
+    "institutions": [
+     "University of Beira Interior",
+     "Universidade Kimpa Vita",
+     "Universidad de Salamanca"
+    ],
+    "countries": [
+     "AO",
+     "PT",
+     "ES"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7247747608"
+   },
+   "rank": 4,
+   "queries": [
+    "farnesene"
+   ],
+   "sid": "S20"
+  },
+  {
+   "kind": "paper",
+   "title": "Thermal and Mechanical Properties of High Sulfur‐Content Materials",
+   "url": "https://doi.org/10.1002/pola.70408",
+   "source": "Journal of Polymer Science",
+   "published": "2026-12-06",
+   "lang": "en",
+   "summary": "Elemental sulfur is generated in large quantities as a byproduct of petroleum refining, motivating the development of new strategies for its value‐added utilization. The introduction of inverse vulcanization enabled the incorporation of high sulfur loadings into polymeric materials through reaction with unsaturated comonomers. Since then, the scope of sulfur‐based polymer synthesis has expanded beyond conventional olefins to include triglycerides, terpenoids, biomass‐derived feedstocks, polymers, and waste derived materials providing increasingly sustainable approaches to sulfur utilization. The resulting high sulfur content materials (HSMs) exhibit diverse thermal, mechanical, optical, sorp…",
+   "meta": {
+    "institutions": [
+     "Clemson University"
+    ],
+    "countries": [
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7247748476"
+   },
+   "rank": 2,
+   "queries": [
+    "farnesene polymer rubber"
+   ],
+   "sid": "S21"
+  },
+  {
+   "kind": "paper",
+   "title": "There Is No Place Like Home: Plant Specialized Metabolism Engineering in Plant Hosts",
+   "url": "https://doi.org/10.3390/plants15233845",
+   "source": "Plants",
+   "published": "2026-12-05",
+   "lang": "en",
+   "summary": "Advances in plant and microbial biotechnology have significantly improved the production of bioactive plant specialized metabolites. Recent efforts have focused on heterologous expression in microorganisms, particularly yeast, as engineered plant metabolite production platforms. This is mostly due to advantages related to cultivation control and scaling up. However, the concerted structural, functional, spatial, and temporal complexity of the multilayer regulation of plant specialized metabolism poses a significant challenge to achieve high-yield production in microbial cells. Engineering both the original source and alternative plant species remains a powerful tool for sourcing target metab…",
+   "meta": {
+    "institutions": [
+     "Universidade Federal do Rio Grande do Sul"
+    ],
+    "countries": [
+     "BR"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7247779281"
+   },
+   "rank": 10,
+   "queries": [
+    "sesquiterpene metabolic engineering yeast"
+   ],
+   "sid": "S22"
+  },
+  {
+   "kind": "paper",
+   "title": "CRISPR-Cas–Mediated Metabolic Pathway Engineering for Enhanced Lycopene Production in Saccharomyces cerevisiae: A Simulation-Supported Comparative Analysis",
+   "url": "https://doi.org/10.55248/gengpi.07.1226.40022",
+   "source": "International Journal of Research Publication and Reviews",
+   "published": "2026-12-04",
+   "lang": "en",
+   "summary": "CRISPR-Cas technologies enable pathway-scale rather than gene-by-gene engineering of microbial cell factories. With CRISPR-Cas, we can improve high-value bioproducts by systematically integrating control of supply of precursor metabolites, competing pathways and pathway capacities. In this study, we compare five engineering strategies for lycopene biosynthesis in Saccharomyces cerevisiae within a simulation-supported comparative framework using a simulated dataset: (i) conventional metabolic engineering, (ii) single-target CRISPR-Cas9 engineering, (iii) multiplex CRISPR-Cas9 engineering, (iv) CRISPRi/CRISPRa regulation, and (v) a control strain expressing the basal level of lycopene biosynth…",
+   "meta": {
+    "institutions": [
+     "University of the People",
+     "Medi-Caps University"
+    ],
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7249555889"
+   },
+   "rank": 3,
+   "queries": [
+    "sesquiterpene metabolic engineering yeast",
+    "mevalonate pathway farnesyl pyrophosphate engineering"
+   ],
+   "sid": "S23"
+  },
+  {
+   "kind": "paper",
+   "title": "Microbial conversion of renewable carbon to platform molecules for catalytic upgrading to sustainable aviation fuel",
+   "url": "https://doi.org/10.18331/brj2026.13.4.3",
+   "source": "Biofuel Research Journal",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "The rapid expansion of sustainable aviation fuel (SAF) production requires a broader range of renewable feedstocks and fuel precursors than those currently supplied by commercial technologies. Existing SAF pathways are dominated by thermochemical and catalytic processes, but their long-term deployment is constrained by feedstock availability, process complexity, and energy demand. Microbial biotechnology provides an alternative by converting lignocellulosic biomass, organic wastes, and C1 gases (CO, CO2, and CH4) into diverse SAF precursors, including alcohols, volatile fatty acids (VFAs), medium-chain carboxylic acids (MCCAs), microbial lipids, lignin-derived intermediates, renewable natura…",
+   "meta": {
+    "institutions": [
+     "Washington State University Tri-Cities",
+     "Washington State University"
+    ],
+    "countries": [
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7242009718"
+   },
+   "rank": 1,
+   "queries": [
+    "beta-farnesene production",
+    "alpha-farnesene biosynthesis",
+    "farnesene synthase",
+    "farnesene Yarrowia lipolytica",
+    "farnesene Saccharomyces cerevisiae",
+    "farnesane jet fuel"
+   ],
+   "sid": "S24"
+  },
+  {
+   "kind": "paper",
+   "title": "Prey-associated odors modulate sex pheromone production in the lady beetle Harmonia axyridis",
+   "url": "https://doi.org/10.1007/s10886-026-01782-8",
+   "source": "Journal of Chemical Ecology",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "",
+   "meta": {
+    "institutions": [
+     "University of Liège",
+     "Gembloux Agro-Bio Tech"
+    ],
+    "countries": [
+     "BE"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7249792648"
+   },
+   "rank": 1,
+   "queries": [
+    "farnesene",
+    "E-beta-farnesene aphid"
+   ],
+   "sid": "S25"
+  },
+  {
+   "kind": "paper",
+   "title": "Review Article: The Role of Algae in Assessing Water Quality",
+   "url": "https://doi.org/10.36329/jkcm/2026/v6.i1.22822",
+   "source": "Journal of Kufa for Chemical Sciences",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "Water pollution has emerged as a major problem due to climate change, population growth, and industrial and agricultural development. Therefore, this study aims to highlight the vital role of algae in assessing water quality and as an important indicator of the health of aquatic ecosystems. Algae act on the accumulation of heavy metals and pesticides resulting from various human activities, altering photosynthesis and affecting algal growth. Excessive algal growth indicates phosphorus and nitrogen pollution, the two main factors contributing to nutrient overload, which leads to the proliferation of toxic blue-green algae (Cyano HABs) and the spread of foul odors in the water, rendering it un…",
+   "meta": {
+    "institutions": [
+     "University of Baghdad"
+    ],
+    "countries": [
+     "IQ"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7247208199"
+   },
+   "rank": 0,
+   "queries": [
+    "farnesene methanol OR CO2 OR cyanobacteria"
+   ],
+   "sid": "S26"
+  },
+  {
+   "kind": "paper",
+   "title": "Waste-derived mango kernel starch–lemon peel pectin films incorporated with Nepeta crispa essential oil-loaded Pickering emulsion for active food packaging",
+   "url": "https://doi.org/10.1016/j.afres.2026.102972",
+   "source": "Applied Food Research",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "This study developed active films based on mango kernel starch (MKS) and lemon peel waste-derived pectin (LP), incorporating a Pickering emulsion (PE) containing Nepeta crispa essential oil (NEO) and stabilized by sesame protein isolate nanoparticles (SPINs). SPINs exhibited an average particle size of 37 ± 11 nm, while the prepared PE showed a mean droplet size of 4.9 ± 0.8 µm and a PDI of 0.237. Incorporation of PE and NEO modified the surface morphology and molecular organization of the MKS/LP films, as evidenced by SEM, FTIR, and XRD analyses, while the films retained a predominantly amorphous structure. Response surface methodology showed that PE and NEO concentrations significantly aff…",
+   "meta": {
+    "institutions": [
+     "Isfahan University of Technology",
+     "University of Zanjan"
+    ],
+    "countries": [
+     "IR"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7250724654"
+   },
+   "rank": 1,
+   "queries": [
+    "farnesene Escherichia coli"
+   ],
+   "sid": "S27"
+  },
+  {
+   "kind": "paper",
+   "title": "Multi-omics profiling of coal-dust-induced pulmonary fibrosis identifies arachidonic acid metabolism as a candidate core dysregulated pathway",
+   "url": "https://doi.org/10.1016/j.ecoenv.2026.121158",
+   "source": "Ecotoxicology and Environmental Safety",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "Coal workers pneumoconiosis (CWP) is the most common occupational disease among coal miners, which is a lung disease caused by long-term inhalation of coal dust and retention in the lungs. Despite extensive characterization of the inflammatory and fibrotic responses, the systematic molecular reprogramming remains incompletely understood. We integrated whole transcriptome (mRNA, miRNA, lncRNA), proteome, and metabolome profiling of lung tissue from a CWP mouse model induced by coal dust particles. Transcriptomic analysis revealed chemokine/IL-17 signaling activation and myofibroblast activation signatures. Proteomic profiling highlighted extracellular matrix remodeling, integrin signaling, an…",
+   "meta": {
+    "institutions": [
+     "Shanxi Medical University",
+     "First Hospital of Shanxi Medical University",
+     "Second Hospital of Shanxi Medical University"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7250056640"
+   },
+   "rank": 8,
+   "queries": [
+    "alpha-farnesene biosynthesis"
+   ],
+   "sid": "S28"
+  },
+  {
+   "kind": "paper",
+   "title": "Comparative volatile and transcriptome analyses identify biosynthetic genes associated with floral scent variation in Michelia",
+   "url": "https://doi.org/10.1016/j.hpj.2026.10.003",
+   "source": "Horticultural Plant Journal",
+   "published": "2026-12-01",
+   "lang": "en",
+   "summary": "Floral scent is an important trait in Michelia species, yet the metabolic and molecular basis of interspecific scent variation remains poorly understood. Here, we performed comparative analyses of floral volatiles and transcriptomes across five Michelia species ( M. figo , M. cavaleriei , M. maudiae , M. compressa , and M. crassipes ) to characterize the basis of this variation. The five species displayed distinct volatile profiles, differing mainly in terpene and phenylpropanoid/benzenoid content. M. cavaleriei , M. maudiae , and M. compressa accumulated relatively high levels of monoterpenes and phenylpropanoid/benzenoid compounds, whereas levels of both classes were markedly lower in M. f…",
+   "meta": {
+    "institutions": [
+     "State Key Laboratory of Pharmaceutical Biotechnology",
+     "Nanjing University",
+     "Zhejiang University",
+     "Purdue University West Lafayette"
+    ],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7250256392"
+   },
+   "rank": 10,
+   "queries": [
+    "farnesene synthase"
+   ],
+   "sid": "S29"
+  },
+  {
+   "kind": "paper",
+   "title": "Terpene chemistry and biosynthesis in Eucalyptus neglecta Maiden, a cold-hardy biomass crop candidate",
+   "url": "https://doi.org/10.1016/j.indcrop.2026.124796",
+   "source": "Industrial Crops and Products",
+   "published": "2026-11-18",
+   "lang": "en",
+   "summary": "Species within the genus Eucalyptus show promise as biomass crops for producing terpenes as fuels and chemicals. Although terpene biosynthesis has been investigated in several Eucalyptus species, this research has yet to extend to cold-hardy species, which are critical for broadening cultivation into temperate regions. Here, we investigated the terpene chemical profile and biosynthesis in a cold-hardy species Eucalyptus neglecta Maiden grown in a temperate climate. We found that mature leaves of E. neglecta contain 19 monoterpenes and 24 sesquiterpenes, including 7 unidentified sesquiterpenes, with monoterpenes accounting for approximately 63% of the total terpenes. Through the analysis of m…",
+   "meta": {
+    "institutions": [
+     "Oak Ridge National Laboratory",
+     "Center for Bioenergy Innovation",
+     "University of Tennessee at Knoxville"
+    ],
+    "countries": [
+     "US"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7235300595"
+   },
+   "rank": 5,
+   "queries": [
+    "farnesene synthase",
+    "farnesene Escherichia coli"
+   ],
+   "sid": "S30"
+  },
+  {
+   "kind": "paper",
+   "title": "Sustainable Aviation Fuel Production: Advances in Reaction Engineering and Process Systems",
+   "url": "https://doi.org/10.3390/catal16111018",
+   "source": "Catalysts",
+   "published": "2026-11-16",
+   "lang": "en",
+   "summary": "Diverse sustainable aviation fuel (SAF) production pathways entail distinct reaction configurations and downstream processing demands, driven by variations in carbon skeleton formation mechanisms and primary product distributions. Focusing on major pathways, including hydroprocessed esters and fatty acids (HEFA), gasification-Fischer-Tropsch (G-FT), alcohol-to-jet (ATJ), methanol-to-jet (MTJ), and power-and-biomass-to-liquid (PtL/PBtL), this review systematically examines critical process nodes spanning feedstock preparation, core reactions, reactor configurations, product upgrading, separation, material recycling, hydrogen supply, and energy utilization. Furthermore, it compares the target …",
+   "meta": {
+    "institutions": [
+     "Shandong Electric Power Engineering Consulting Institute Corp",
+     "Shantou University"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7233815684"
+   },
+   "rank": 2,
+   "queries": [
+    "farnesane jet fuel"
+   ],
+   "sid": "S31"
+  },
+  {
+   "kind": "paper",
+   "title": "Multifaceted Anticancer Mechanisms of Ginger (Zingiber officinale) Bioactives: Cellular Insights and Clinical Perspective",
+   "url": "https://doi.org/10.3390/molecules31224115",
+   "source": "Molecules",
+   "published": "2026-11-14",
+   "lang": "en",
+   "summary": "Cancer remains a major global health challenge, highlighting the need for novel therapeutic strategies that combine anticancer efficacy with improved safety profiles. Ginger (Zingiber officinale Roscoe) contains several bioactive compounds, particularly 6-gingerol and 6-shogaol, which have demonstrated promising anticancer properties in preclinical studies. From a structural perspective, 6-gingerol is characterized by the presence of three distinct pharmacophoric regions: an aromatic vanillyl moiety, a β-hydroxyketone fragment, and a hydrophobic aliphatic side chain. Through the dehydration of its β-hydroxyketone fragment, 6-gingerol can be converted into 6-shogaol. This review summarizes cu…",
+   "meta": {
+    "institutions": [
+     "Medical University of Silesia"
+    ],
+    "countries": [
+     "PL"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7233764209"
+   },
+   "rank": 21,
+   "queries": [
+    "beta-farnesene production"
+   ],
+   "sid": "S32"
+  },
+  {
+   "kind": "paper",
+   "title": "From Binders to Architectural Interfaces: Alternative Scaffolds for Synthetic Recognition and Catalysis",
+   "url": "https://doi.org/10.3390/synbio4040025",
+   "source": "SynBio",
+   "published": "2026-11-13",
+   "lang": "en",
+   "summary": "Binding domains in synthetic biology are commonly selected as if molecular affinity were portable across receptors, cell types and biochemical assemblies. This affinity-centric assumption is the central bottleneck addressed in this review. We advance architecture-conditioned interface engineering: the joint selection of a recognition or recruitment protein and its host architecture against a specified system-level transfer function. In synthetic receptor–based cell and gene therapies, exemplified by chimeric antigen receptors (CARs), single-chain variable fragments (scFvs) remain the clinical benchmark, but their two-domain topology, linker dependence and context-sensitive developability can…",
+   "meta": {
+    "institutions": [
+     "Chinese Academy of Sciences",
+     "Shenzhen Institutes of Advanced Technology",
+     "Shenzhen Institute of Synthetic Biology",
+     "East China University of Science and Technology",
+     "State Key Laboratory of Bioreactor Engineering"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7225989128"
+   },
+   "rank": 14,
+   "queries": [
+    "alpha-farnesene biosynthesis",
+    "farnesene Saccharomyces cerevisiae"
+   ],
+   "sid": "S33"
+  },
+  {
+   "kind": "paper",
+   "title": "Dissecting the genetic architecture and candidate genes of latex yield traits in Hevea brasiliensis using integrative ultra-dense QTL mapping and transcriptome analysis",
+   "url": "https://doi.org/10.1016/j.indcrop.2026.124741",
+   "source": "Industrial Crops and Products",
+   "published": "2026-11-07",
+   "lang": "en",
+   "summary": "Hevea brasiliensis is the sole commercial source of natural rubber at industrial scale, yet the polygenic architecture underlying latex productivity has constrained the pace of genetic improvement. In this study, we constructed an ultra-dense SNP-based linkage map from whole-genome resequencing data generated for a biparental F 1 population (IAN-873 ×CATAS-106) and employed to map quantitative trait loci (QTLs) for latex yield related traits across two environments. A total of 20,730,159 high-confidence SNPs were condensed into 5069 recombination bin markers spanning 18 linkage groups and genetic length of 10,779.69 cM, with a mean inter-bin interval of 2.35 cM. QTL analysis identified 146 l…",
+   "meta": {
+    "institutions": [
+     "Chinese Academy of Tropical Agricultural Sciences",
+     "Rubber Research Institute"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7225467305"
+   },
+   "rank": 1,
+   "queries": [
+    "alpha-farnesene biosynthesis",
+    "farnesene synthase",
+    "farnesene polymer rubber",
+    "mevalonate pathway farnesyl pyrophosphate engineering"
+   ],
+   "sid": "S34"
+  },
+  {
+   "kind": "paper",
+   "title": "Metabolic engineering of Saccharomyces cerevisiae for squalene-enriched biomass production and evaluation of the protective effects of its lysate against DSS-induced colitis",
+   "url": "https://doi.org/10.1016/j.jafr.2026.103432",
+   "source": "Journal of Agriculture and Food Research",
+   "published": "2026-11-07",
+   "lang": "en",
+   "summary": "Growing shortages of feed protein resources and the urgent demand to reduce antibiotic usage in animal husbandry have accelerated the development of functional feed ingredients with nutritional and intestinal protective dual benefits. As a well-established single-cell protein source, yeast biomass represents a promising platform for functional feed development. In this study, a farnesyl pyrophosphate (FPP)-overproducing Saccharomyces cerevisiae chassis was engineered for squalene overaccumulation. Overexpression of ERG9 (squalene synthase gene) enhanced FPP-to-squalene conversion, while replacement of the native ERG1 (squalene epoxidase gene) promoter with a weak promoter attenuated downstre…",
+   "meta": {
+    "institutions": [
+     "Hubei Normal University",
+     "Hubei Polytechnic University",
+     "Daye People's Hospital"
+    ],
+    "countries": [
+     "CN"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7225389080"
+   },
+   "rank": 11,
+   "queries": [
+    "mevalonate pathway farnesyl pyrophosphate engineering"
+   ],
+   "sid": "S35"
+  },
+  {
+   "kind": "paper",
+   "title": "Bio-based poly(dibutyl itaconate-co-butadiene) for enhanced compatibility and performance in SSBR/NR tire tread blends",
+   "url": "https://doi.org/10.1016/j.coco.2026.102987",
+   "source": "Composites Communications",
+   "published": "2026-11-05",
+   "lang": "en",
+   "summary": "",
+   "meta": {
+    "institutions": [
+     "Centre National de la Recherche Scientifique",
+     "Laboratoire Réactions et Génie des Procédés",
+     "State Key Laboratory of Organic-Inorganic Composite Materials",
+     "Beijing University of Chemical Technology",
+     "Université de Lorraine",
+     "Xi'an Jiaotong University"
+    ],
+    "countries": [
+     "CN",
+     "FR"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7225322591"
+   },
+   "rank": 0,
+   "queries": [
+    "farnesene polymer rubber"
+   ],
+   "sid": "S36"
+  },
+  {
+   "kind": "paper",
+   "title": "Phytochemical Characterization and Antibacterial assessment of Essential oils Derived from Teucrium stocksianum Boiss. and Selected Salvia Species",
+   "url": "https://doi.org/10.22034/jmpb.2026.371878.2128",
+   "source": "Journal of Medicinal plants and By-product",
+   "published": "2026-11-01",
+   "lang": "en",
+   "summary": "Species belonging to the genera Teucrium and Salvia (Lamiaceae) are widely recognized in ethnomedicine, particularly in the Baluchestan region, as important medicinal plants used in the treatment of ailments such as colds and gastrointestinal disorders, largely attributed to their terpene-rich essential oils (EOs). The aim of this study was to characterize the chemical composition and evaluate the antimicrobial activity of EOs obtained from selected Salvia species and Teucrium stocksianum. In the present study, EOs obtained from Teucrium stocksianum Boiss, Salvia artemisioides Boiss, Salvia abrotanoides Karel., and Salvia yangii Benth., collected from the Baluchestan region of Iran, were che…",
+   "meta": {
+    "institutions": [],
+    "countries": [],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7241997459"
+   },
+   "rank": 0,
+   "queries": [
+    "farnesene Escherichia coli"
+   ],
+   "sid": "S37"
+  },
+  {
+   "kind": "paper",
+   "title": "Influence of Commercial Yeast Strains and Fermentation Temperature on Alcohol Content and Aroma Profile in Low-Alcohol Beer Production",
+   "url": "https://doi.org/10.3390/app162010230",
+   "source": "Applied Sciences",
+   "published": "2026-10-15",
+   "lang": "en",
+   "summary": "The production of low-alcohol beer with acceptable sensory quality remains a technological challenge because limiting ethanol formation may affect fermentation performance and aroma development. This study evaluated the combined effects of yeast strain and fermentation temperature on fermentation performance, physicochemical properties, volatile compounds, and sensory characteristics of low-alcohol beers. Two conventional brewing strains (Saccharomyces cerevisiae US-05 and Saccharomyces pastorianus W-34/70) were compared with the dedicated low-alcohol strain LA-01. Wort was fermented at 5, 10, and 15 °C, while LA-01 was fermented at its recommended temperature of 15 °C. Alcohol content, appa…",
+   "meta": {
+    "institutions": [
+     "University of Agriculture in Krakow"
+    ],
+    "countries": [
+     "PL"
+    ],
+    "cited_by": 0,
+    "openalex_id": "https://openalex.org/W7222241656"
+   },
+   "rank": 1,
+   "queries": [
+    "alpha-farnesene biosynthesis",
+    "farnesene Saccharomyces cerevisiae"
+   ],
+   "sid": "S38"
+  }
+ ]
+}
